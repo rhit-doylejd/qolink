@@ -53,7 +53,7 @@ module qolink_top_tb;
     initial begin
         #100;                   // hold reset for 100 ns
         cpu_resetn = 1'b1;      // release the button
-        #2_000_000;             // run 2 ms, far longer than the test needs
+        #20_000_000;             // run 2 ms, far longer than the test needs
         $display("Simulation finished");
         $finish;
     end

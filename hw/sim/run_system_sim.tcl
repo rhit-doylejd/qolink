@@ -59,7 +59,9 @@ cd $simdir
 try {
     puts [exec -ignorestderr xvhdl --2008 --work neorv32 {*}$neorv32_files]
     puts [exec -ignorestderr xvhdl --2008 "$repo/hw/rtl/qolink_cpu.vhd"]
-    puts [exec -ignorestderr xvlog "$repo/hw/rtl/qolink_regs.v" \
+    puts [exec -ignorestderr xvlog "$repo/hw/rtl/fifo.v" \
+                                   "$repo/hw/rtl/loopback.v" \
+                                   "$repo/hw/rtl/qolink_regs.v" \
                                    "$repo/hw/rtl/qolink_top.v" \
                                    "$repo/hw/sim/qolink_top_tb.v"]
     puts [exec -ignorestderr xelab qolink_top_tb -L neorv32 -debug typical -s qolink_top_sim]

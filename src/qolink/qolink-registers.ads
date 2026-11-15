@@ -1,7 +1,9 @@
 with System;
 with Interfaces;
 
-package QOLink.Registers is
+package QOLink.Registers
+  with SPARK_Mode
+is
 
    use Interfaces;
 
