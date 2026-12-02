@@ -74,13 +74,13 @@ assign receive_accept = receive_valid && receive_ready;
 assign packet_valid = !reset && (state == OUTPUT); //packet ready to send
 assign packet_accept = packet_valid && packet_ready; //packet transfers when both sides ready
 assign crc_reset = reset || (state == IDLE); //reset crc module between frames
-assign crc_data = (state == HEADER) ? header_reg : receive_data; //if state is header feed header register to crc module
+assign crc_input = (state == HEADER) ? header_reg : receive_data; //if state is header feed header register to crc module
 assign crc_enable = !reset && ((state == HEADER) || (receive_accept && ((state == TIMESTAMP) || (state == PAYLOAD))));
 
 //set up crc module
 crc32_byte crc_module(
     .clk(clk),
-    .in(transmit_data),
+    .in(crc_input),
     .reset(crc_reset),
     .enable(crc_enable),
     .out(crc_output)
@@ -92,7 +92,7 @@ always @(posedge clk or posedge reset) begin
         done <= 0;
         error <= 0;
         
-        //oclear utputs
+        //clear outputs
         packet_class <= 0;
         sequence <= 0;
         calculated_delay <= 0;
