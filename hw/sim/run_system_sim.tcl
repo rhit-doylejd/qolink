@@ -5,8 +5,10 @@
 #     source C:/senior-design/repositories/branches/qolink/hw/sim/run_system_sim.tcl
 #
 # Before running:
-#   1. Ada built with Simulation_Build = True (src/neorv32/neorv32.ads)
-#   2. build/neorv32_imem_image.vhd regenerated with image_gen
+#   - Nothing: the firmware Makefile ('alr exec -- make sim', see
+#     hw/scripts/make_image.tcl) rebuilds build/neorv32_imem_image.vhd with
+#     Simulation_Build = True. If alr or make is missing, the existing image
+#     is used with a warning.
 # ============================================================================
 
 # Repo root = two folders above this script (hw/sim -> repo)
@@ -19,9 +21,9 @@ set simdir "$repo/build/sim"
 if {![file exists "$rtl/file_list_core.f"]} {
     error "Cannot find $rtl/file_list_core.f - is the NEORV32 submodule checked out?"
 }
-if {![file exists $image]} {
-    error "Missing $image - build the Ada program and run image_gen first"
-}
+# Build the Ada program and regenerate the IMEM image (simulation build)
+source "$repo/hw/scripts/make_image.tcl"
+qolink_make_image $repo sim
 
 # ---- 1. NEORV32 file list, with our IMEM image swapped in --------------------
 set fh [open "$rtl/file_list_core.f" r]
