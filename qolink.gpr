@@ -14,7 +14,8 @@ project Qolink is
    package Compiler is
       for Default_Switches ("Ada") use
         ("-g", "-O1", "-gnat2022", "-gnatwa", "-gnatw.X",
-         "-ffunction-sections", "-fdata-sections");
+         "-ffunction-sections", "-fdata-sections",
+         "-gnateDTARGET=" & external ("QOLINK_TARGET", "hw"));
       for Default_Switches ("Asm_Cpp") use ("-g");
    end Compiler;
 
