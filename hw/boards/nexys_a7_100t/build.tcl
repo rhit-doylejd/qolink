@@ -5,8 +5,10 @@
 #     source C:/senior-design/repositories/branches/qolink/hw/boards/nexys_a7_100t/build.tcl
 #
 # Before running:
-#   1. Ada built with Simulation_Build = False (src/neorv32/neorv32.ads)
-#   2. build/neorv32_imem_image.vhd regenerated with image_gen
+#   - Nothing: the firmware Makefile ('alr exec -- make hw', see
+#     hw/scripts/make_image.tcl) rebuilds build/neorv32_imem_image.vhd with
+#     Simulation_Build = False. If alr or make is missing, the existing image
+#     is used with a warning.
 #
 # Output: build/nexys_a7_100t/qolink_top.bit and reports
 # ============================================================================
@@ -19,9 +21,9 @@ set image     "$repo/build/neorv32_imem_image.vhd"
 set outdir    "$repo/build/nexys_a7_100t"
 set part      xc7a100tcsg324-1
 
-if {![file exists $image]} {
-    error "Missing $image - build the Ada program and run image_gen first"
-}
+# Build the Ada program and regenerate the IMEM image (hardware build)
+source "$repo/hw/scripts/make_image.tcl"
+qolink_make_image $repo hw
 
 # Start from an empty in-memory design (safe to re-run in the same shell)
 close_project -quiet
