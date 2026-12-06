@@ -8359,7 +8359,7 @@
 				)
 			)
 		)
-		(property "Value" "15pF"
+		(property "Value" "40pF"
 			(at 185.42 142.748 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8597,7 +8597,7 @@
 				)
 			)
 		)
-		(property "Value" "15pF"
+		(property "Value" "40pF"
 			(at 185.42 160.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8677,7 +8677,7 @@
 				)
 			)
 		)
-		(property "Value" "15pF"
+		(property "Value" "40pF"
 			(at 185.42 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10366,7 +10366,7 @@
 				)
 			)
 		)
-		(property "Value" "15pF"
+		(property "Value" "40pF"
 			(at 185.42 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
