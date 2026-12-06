@@ -7,3 +7,6 @@ project-files = ["qolink.gpr"]
 
 [[depends-on]]
 gnat_riscv64_elf = "*"
+
+[[depends-on]]
+gnatprove = "^16.1.0"

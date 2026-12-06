@@ -5,6 +5,9 @@
 #   make sim        simulation image (Simulation_Build = True)
 #   make clean
 #
+#   APP selects the program in apps/ (default scratch_test, see qolink.gpr):
+#   make hw APP=loopback_test
+#
 # Run through Alire so the RISC-V tools (and, on Windows, Alire's MSYS2 make,
 # sed, grep, gcc) are on PATH:   alr exec -- make
 # hw/boards/nexys_a7_100t/build.tcl and hw/sim/run_system_sim.tcl do this.
@@ -16,9 +19,9 @@
 # ============================================================================
 
 NEORV32   := hw/third_party/neorv32
-MAIN      := $(shell sed -n 's/.*for Main use ("\([^"]*\)\.adb").*/\1/p' qolink.gpr)
-ELF       := bin/$(MAIN)
-BIN       := build/$(MAIN).bin
+APP       ?= scratch_test
+ELF       := bin/$(APP)
+BIN       := build/$(APP).bin
 VHD       := build/neorv32_imem_image.vhd
 EXE       := $(if $(filter Windows_NT,$(OS)),.exe)
 IMAGE_GEN := $(NEORV32)/sw/image_gen/image_gen$(EXE)
@@ -32,7 +35,7 @@ sim: TARGET := sim
 hw sim: $(VHD)
 
 $(ELF): FORCE
-	alr -n build -- -XQOLINK_TARGET=$(TARGET)
+	alr -n build -- -XQOLINK_TARGET=$(TARGET) -XAPP=$(APP)
 
 $(BIN): $(ELF)
 	@mkdir -p build
