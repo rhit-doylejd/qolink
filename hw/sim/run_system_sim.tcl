@@ -63,8 +63,11 @@ try {
     puts [exec -ignorestderr xvhdl --2008 "$repo/hw/rtl/qolink_cpu.vhd"]
     puts [exec -ignorestderr xvlog "$repo/hw/rtl/qolink_regs.v" \
                                    "$repo/hw/rtl/qolink_top.v" \
-                                   "$repo/hw/sim/qolink_top_tb.v"]
-    puts [exec -ignorestderr xelab qolink_top_tb -L neorv32 -debug typical -s qolink_top_sim]
+                                   "$repo/hw/rtl/loopback.v" \
+                                   "$repo/verilog/rtl/fifo.v" \
+                                   "$repo/hw/sim/qolink_top_tb.v" \
+                                   $glbl]
+    puts [exec -ignorestderr xelab qolink_top_tb glbl -L neorv32 -L unisims_ver -debug typical -s qolink_top_sim]
     puts [exec -ignorestderr xsim qolink_top_sim -R]
 } finally {
     cd $repo

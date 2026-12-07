@@ -59,7 +59,9 @@ if {!$image_swapped} {
 # ---- Read sources ------------------------------------------------------------
 read_vhdl -vhdl2008 -library neorv32 $neorv32_files
 read_vhdl -vhdl2008 "$repo/hw/rtl/qolink_cpu.vhd"
-read_verilog [list "$repo/hw/rtl/qolink_regs.v" "$repo/hw/rtl/qolink_top.v"]
+read_verilog [list "$repo/hw/rtl/qolink_regs.v" "$repo/hw/rtl/qolink_top.v" \
+                   "$repo/hw/rtl/loopback.v" \
+                   "$repo/verilog/rtl/fifo.v"]
 read_xdc "$board_dir/nexys_a7_100t.xdc"
 
 # ---- Synthesis -----------------------------------------------------------------
