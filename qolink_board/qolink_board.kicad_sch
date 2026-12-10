@@ -5541,7 +5541,7 @@
 		)
 		(uuid "afbf9171-69bf-4682-9859-aa3277bc8802")
 	)
-	(label "dat_out"
+	(label "~{clk_out}"
 		(at 113.03 135.89 180)
 		(effects
 			(font
@@ -5591,7 +5591,7 @@
 		)
 		(uuid "cfdbb24b-313d-4c99-acec-2a4af26a1188")
 	)
-	(label "~{clk_out}"
+	(label "dat_out"
 		(at 125.73 138.43 0)
 		(effects
 			(font
