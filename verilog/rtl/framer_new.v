@@ -72,7 +72,7 @@ wire transmit_accept;
 wire [47:0] timestamp_subtract; //assigned as current_timestamp - timestamp_reg (Timestamp C - timestamp A)
 
 //connects to the CRC module
-wire crc_reset;
+wire crc_header;
 wire crc_enable;
 wire [31:0] crc_output;
 integer i;
@@ -84,16 +84,17 @@ assign transmit_accept = transmit_valid && transmit_ready;
 assign transmit_start = (state == HEADER); //signals to encoder that header is being transmitted
 assign timestamp_req = (state == TIMESTAMP_REQ) && !reset;
 assign timestamp_subtract = current_timestamp - timestamp_reg;
-assign crc_reset = reset || (state == IDLE); //reset when signal given or when idle
+assign crc_header = transmit_accept && (state == HEADER); //reset when signal given or when idle
 assign crc_enable = transmit_accept && ((state == HEADER) || (state == TIMESTAMP) || (state == PAYLOAD));
 
 //set up crc module
-crc32_byte crc_module(
+crc32_byte_new crc_module(
     .clk(clk),
     .in(transmit_data),
-    .reset(crc_reset),
+    .reset(reset),
     .enable(crc_enable),
-    .out(crc_output)
+    .out(crc_output),
+    .header_byte(crc_header)
 );
 
 //update output for state
