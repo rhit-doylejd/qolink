@@ -2329,6 +2329,158 @@
 			)
 		)
 	)
+	(footprint "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(layer "F.Cu")
+		(uuid "c02a0cd9-a6dd-49fa-b4c5-a7be8fd1f7bd")
+		(at 149.6 120.38 90)
+		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "capacitor handsolder")
+		(property "Reference" "C10"
+			(at 0 -1.05 90)
+			(layer "F.SilkS")
+			(uuid "b9d36192-151b-4d48-8421-5aff27bdf387")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 0 1.05 90)
+			(layer "F.Fab")
+			(uuid "17ba9015-d208-4252-b2cb-e4d6dd89010f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4f805a6-5a6b-4852-8329-2ae0f79bd539")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6608907-b8b6-407b-9091-6daa6f6cdf11")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 90)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ba7cb558-4af6-43c2-b768-f24b22c1ca98")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/02b6f33e-471b-46fa-aac3-2bf46300f1ee")
+		(sheetname "/")
+		(sheetfile "qolink_board.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.88 -0.35)
+			(end 0.88 0.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "b7ce8fdd-c76e-4954-bfd1-4a772fd24661")
+		)
+		(fp_rect
+			(start -0.3 -0.15)
+			(end 0.3 0.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "6053cffe-57a1-473f-9f8a-feb8499b8a9f")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 -0.68 90)
+			(layer "F.Fab")
+			(uuid "addc95a9-89cb-4fcc-8b08-74d596caf8bc")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "" smd roundrect
+			(at -0.4325 0 90)
+			(size 0.458 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "db09e58b-c357-4ad0-b3a9-c5baa44d817e")
+		)
+		(pad "" smd roundrect
+			(at 0.4325 0 90)
+			(size 0.458 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "eb9e3805-cfa8-4e6f-a1fa-5d14ea418614")
+		)
+		(pad "1" smd roundrect
+			(at -0.4075 0 90)
+			(size 0.635 0.4)
+			(layers "F.Cu" "F.Mask")
+			(roundrect_rratio 0.25)
+			(net "VCC")
+			(pintype "passive")
+			(uuid "c4279197-d594-434d-8516-e33910dd8b32")
+		)
+		(pad "2" smd roundrect
+			(at 0.4075 0 90)
+			(size 0.635 0.4)
+			(layers "F.Cu" "F.Mask")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "44d114af-969d-4a64-98e4-ab52354cf626")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "custom:PinHeader_2x06_P2.54mm_Horizontal-around_count"
 		(layer "F.Cu")
 		(uuid "c5b75b90-150b-4f1c-8569-f41f63a9abd9")
@@ -4006,7 +4158,7 @@
 			(at 1.6 3.62 270)
 			(size 1.15 1.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(R11-Pad1)")
+			(net "Net-(R10-Pad2)")
 			(pinfunction "3_3")
 			(pintype "unspecified")
 			(uuid "fc1fd0ea-b384-4ee7-842f-33f64fdb3743")
@@ -4033,7 +4185,7 @@
 			(at 1.6 -3.62 270)
 			(size 1.15 1.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(R10-Pad2)")
+			(net "Net-(R11-Pad1)")
 			(pinfunction "6_6")
 			(pintype "unspecified")
 			(uuid "c4bb7289-4a5b-4242-81d6-02c7b20f2dd2")
