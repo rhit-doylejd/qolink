@@ -457,13 +457,13 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "1feaba7a-963f-4a23-a019-3f26daa64636")
-		(at 143.51 100.33)
+		(at 141.605 101.6375 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R9"
-			(at 0 -1.17 0)
+			(at 2.5025 0 90)
 			(layer "F.SilkS")
-			(uuid "d3878575-6f07-4d30-ba87-f6a493f039cd")
+			(uuid "fecee1e2-a8db-498a-9d1a-92c20b7dca38")
 			(effects
 				(font
 					(size 1 1)
@@ -472,9 +472,9 @@
 			)
 		)
 		(property "Value" "82"
-			(at 0 1.17 0)
+			(at -2.5775 0 90)
 			(layer "F.Fab")
-			(uuid "9972f285-9986-4e9b-a294-756d6fbfeee0")
+			(uuid "f00ac01d-b7bf-4233-9a4d-59376c9a15ca")
 			(effects
 				(font
 					(size 1 1)
@@ -483,10 +483,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "24056244-5e83-473c-9e02-80fa9d6d9b12")
+			(uuid "4677bd53-d2a0-462a-84d8-abac8cba1161")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -494,10 +494,10 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d61c9e56-9fbd-4d76-b326-79b91a6a13d2")
+			(uuid "92e199d3-652b-4efe-9d2e-c76d5abae59c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -505,7 +505,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "940df86a-e899-4529-97a6-5e9593a7bbfc")
@@ -529,16 +529,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.167621 -0.38)
-			(end 0.167621 -0.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "45dfe8f7-6923-4ecc-8268-a87b79c583fd")
-		)
-		(fp_line
 			(start -0.167621 0.38)
 			(end 0.167621 0.38)
 			(stroke
@@ -547,6 +537,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "00212285-7a06-4317-91c8-2f9626cefdf7")
+		)
+		(fp_line
+			(start -0.167621 -0.38)
+			(end 0.167621 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "45dfe8f7-6923-4ecc-8268-a87b79c583fd")
 		)
 		(fp_rect
 			(start -1.11 -0.47)
@@ -571,7 +571,7 @@
 			(uuid "a79bd94a-d803-4cad-bcbd-0e34c12e4b47")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "77a28784-7a03-459c-ba9d-8be452898370")
 			(effects
@@ -582,7 +582,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.5975 0)
+			(at -0.5975 0 270)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -591,7 +591,7 @@
 			(uuid "3e1c5133-81ae-4d98-94c5-f94d64786540")
 		)
 		(pad "2" smd roundrect
-			(at 0.5975 0)
+			(at 0.5975 0 270)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -617,7 +617,7 @@
 		(uuid "6404f636-fe6a-43dc-859a-d7605d1950d5")
 		(at 149.86 73.28 180)
 		(property "Reference" "RJ1"
-			(at 0.38 -10.73 0)
+			(at -9.525 -8 0)
 			(layer "F.SilkS")
 			(uuid "fb087dbe-f494-41b0-b71b-25f89072780a")
 			(effects
@@ -1298,7 +1298,7 @@
 			)
 		)
 		(property "Value" "SN74LVC244APWR"
-			(at 0 6.871 90)
+			(at 2.54 5.08 90)
 			(layer "F.Fab")
 			(uuid "62768813-9fef-4077-a658-62950c7afd2a")
 			(effects
@@ -1712,11 +1712,11 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "9be44962-bad7-48e4-ba8f-892424b1029c")
-		(at 155.5375 100.965)
+		(at 156.845 101.6 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R10"
-			(at 0 -1.17 0)
+			(at -2.54 0 90)
 			(layer "F.SilkS")
 			(uuid "c3ba88e1-20a8-4944-9875-3c563c4b467f")
 			(effects
@@ -1727,7 +1727,7 @@
 			)
 		)
 		(property "Value" "82"
-			(at 0 1.17 0)
+			(at 2.54 0 90)
 			(layer "F.Fab")
 			(uuid "0f01ec12-a64f-4354-b8e4-721dc865a462")
 			(effects
@@ -1738,7 +1738,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0ce05906-7221-46dc-8912-2e785c9cf16d")
@@ -1749,7 +1749,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "644583b6-cc6e-4632-bac4-c8b6cc1c13ec")
@@ -1760,7 +1760,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "293d93b2-e2f9-4117-8c18-5a8cc06e4a10")
@@ -1826,7 +1826,7 @@
 			(uuid "aa79d903-a677-4a9b-86ea-0b1552678e35")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "5c02c216-2706-4198-a573-2b899f526f07")
 			(effects
@@ -1837,7 +1837,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.5975 0)
+			(at -0.5975 0 90)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -1846,7 +1846,7 @@
 			(uuid "31a92c74-462a-4edc-91de-ebc9b0876989")
 		)
 		(pad "2" smd roundrect
-			(at 0.5975 0)
+			(at 0.5975 0 90)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -2022,11 +2022,11 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "b3e12d78-0304-4d41-b834-6f8cd8495a4a")
-		(at 151.13 102.955)
+		(at 154.305 101.6 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R7"
-			(at 0 -1.17 0)
+			(at 2.54 0 90)
 			(layer "F.SilkS")
 			(uuid "ed9f2d5c-e0b7-4fe1-b43a-39da796c67f8")
 			(effects
@@ -2037,7 +2037,7 @@
 			)
 		)
 		(property "Value" "82"
-			(at 0 1.17 0)
+			(at -2.54 0 90)
 			(layer "F.Fab")
 			(uuid "17a5872c-792f-4eda-8ca8-2d19691037c8")
 			(effects
@@ -2048,7 +2048,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1e1c1037-ea8b-4194-9de4-b0b83abab1aa")
@@ -2059,7 +2059,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "23307425-12b9-4ae5-8f5d-0480d58e043e")
@@ -2070,7 +2070,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "0c4e17cc-1a27-4ff0-9b5b-8bb0ade83293")
@@ -2094,16 +2094,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.167621 -0.38)
-			(end 0.167621 -0.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f443f404-10dc-4d9f-9c4f-2b644c69af75")
-		)
-		(fp_line
 			(start -0.167621 0.38)
 			(end 0.167621 0.38)
 			(stroke
@@ -2112,6 +2102,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "0a20b9b7-9465-4eb9-8fa7-a9db1b677923")
+		)
+		(fp_line
+			(start -0.167621 -0.38)
+			(end 0.167621 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f443f404-10dc-4d9f-9c4f-2b644c69af75")
 		)
 		(fp_rect
 			(start -1.11 -0.47)
@@ -2136,7 +2136,7 @@
 			(uuid "9b72e7c2-2f83-4d18-a171-e02bf529a49a")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "1218f736-97a1-496f-bd52-7ef560914770")
 			(effects
@@ -2147,7 +2147,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.5975 0)
+			(at -0.5975 0 270)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -2156,7 +2156,7 @@
 			(uuid "dd7e7a07-f5dc-4f90-9957-72759a0f3dcc")
 		)
 		(pad "2" smd roundrect
-			(at 0.5975 0)
+			(at 0.5975 0 270)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -3465,13 +3465,13 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "c7074fbf-f259-4ee4-82dc-30b9bf281571")
-		(at 151.13 100.965)
+		(at 159.385 101.6 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R6"
-			(at 0 -1.17 0)
+			(at 2.54 0 90)
 			(layer "F.SilkS")
-			(uuid "84143bd6-d763-4ab0-aff4-fabbd2505a4b")
+			(uuid "94caeb19-dfd8-4538-8245-1a8d1ace3afa")
 			(effects
 				(font
 					(size 1 1)
@@ -3480,9 +3480,9 @@
 			)
 		)
 		(property "Value" "82"
-			(at 0 1.17 0)
+			(at -2.54 0 90)
 			(layer "F.Fab")
-			(uuid "2e913326-adf1-4ddc-9452-f61d780c9b9d")
+			(uuid "02f47fe3-6a1c-4ef9-a4d4-aff68b0ff0a3")
 			(effects
 				(font
 					(size 1 1)
@@ -3491,10 +3491,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6ded1baf-a179-44ff-a913-83478c350254")
+			(uuid "dfdbd8f8-41d6-4e3c-99be-e9f2c59e0405")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3502,10 +3502,10 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "17542899-4281-4572-bd2c-50fb76630946")
+			(uuid "2a2ab639-7cc1-4990-a7ba-b0a4b22e2126")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3513,7 +3513,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6ba734ec-4bc2-41ef-91ef-99817459c0fd")
@@ -3537,16 +3537,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.167621 -0.38)
-			(end 0.167621 -0.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "0f7453b9-4b3a-45e4-b399-19acf68a1d80")
-		)
-		(fp_line
 			(start -0.167621 0.38)
 			(end 0.167621 0.38)
 			(stroke
@@ -3555,6 +3545,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "6ab1084c-69eb-4204-8b4d-77ce7da2193e")
+		)
+		(fp_line
+			(start -0.167621 -0.38)
+			(end 0.167621 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0f7453b9-4b3a-45e4-b399-19acf68a1d80")
 		)
 		(fp_rect
 			(start -1.11 -0.47)
@@ -3579,7 +3579,7 @@
 			(uuid "3e264615-e2cd-4fab-985a-78f105eb57c4")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "a1c699be-9add-4843-87a9-cf7d1006adfc")
 			(effects
@@ -3590,7 +3590,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.5975 0)
+			(at -0.5975 0 270)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -3599,7 +3599,7 @@
 			(uuid "1b9cf3d5-3473-44ba-a700-5de3f10bfe57")
 		)
 		(pad "2" smd roundrect
-			(at 0.5975 0)
+			(at 0.5975 0 270)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -3636,7 +3636,7 @@
 			)
 		)
 		(property "Value" "G6K-2F-Y-TR DC3"
-			(at 3.175 6.35 90)
+			(at 0.635 6.35 90)
 			(layer "F.Fab")
 			(uuid "eaa72825-b895-477a-818d-b8f01d0f77be")
 			(effects
@@ -4072,11 +4072,11 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "d65741a4-1772-467f-acd4-00acf0370d93")
-		(at 137.795 98.425)
+		(at 139.065 101.6375 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R4"
-			(at 0 -1.17 0)
+			(at 2.5025 0 90)
 			(layer "F.SilkS")
 			(uuid "08cd3669-bbb2-42d5-8ca1-53bf83126ee1")
 			(effects
@@ -4087,7 +4087,7 @@
 			)
 		)
 		(property "Value" "82"
-			(at 0 1.17 0)
+			(at -2.5775 0 90)
 			(layer "F.Fab")
 			(uuid "d052fbdc-c51f-4962-8d71-d37cac8011fc")
 			(effects
@@ -4098,7 +4098,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d4c2bd21-c229-44e9-9811-217ce7951fa3")
@@ -4109,7 +4109,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c892dc10-410d-4bb5-a3e6-7098e9116abe")
@@ -4120,7 +4120,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "7f009a3a-1283-4185-97b9-b2e5d460dc47")
@@ -4144,16 +4144,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.167621 -0.38)
-			(end 0.167621 -0.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "4cf8c35f-9fb7-4a96-ae26-c9ae6417732f")
-		)
-		(fp_line
 			(start -0.167621 0.38)
 			(end 0.167621 0.38)
 			(stroke
@@ -4162,6 +4152,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "b7ca1540-2f18-481d-ad26-54d931f20521")
+		)
+		(fp_line
+			(start -0.167621 -0.38)
+			(end 0.167621 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4cf8c35f-9fb7-4a96-ae26-c9ae6417732f")
 		)
 		(fp_rect
 			(start -1.11 -0.47)
@@ -4186,7 +4186,7 @@
 			(uuid "de47f96e-eba0-4297-b367-e288e09cbc90")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "e9eea065-794a-4a98-8ad8-1d95a7bb15ec")
 			(effects
@@ -4197,7 +4197,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.5975 0)
+			(at -0.5975 0 270)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4206,7 +4206,7 @@
 			(uuid "e4bce7a6-dd28-4bf5-ac03-9124d78fb775")
 		)
 		(pad "2" smd roundrect
-			(at 0.5975 0)
+			(at 0.5975 0 270)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4230,13 +4230,13 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "db26949b-5e61-47fd-97df-eddbd21dc594")
-		(at 143.51 98.34)
+		(at 147.32 101.6375 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R8"
-			(at 0 -1.17 0)
+			(at -2.5025 0 90)
 			(layer "F.SilkS")
-			(uuid "76319d02-6fbc-4e29-9eda-228836f61181")
+			(uuid "864d65ae-b029-4b02-ab9b-bccfaaa1dc32")
 			(effects
 				(font
 					(size 1 1)
@@ -4245,9 +4245,9 @@
 			)
 		)
 		(property "Value" "82"
-			(at 0 1.17 0)
+			(at 2.5775 0 90)
 			(layer "F.Fab")
-			(uuid "d36aa92e-22c5-45d2-8861-dc0a6fde29a8")
+			(uuid "4fd208e3-1e28-420a-9b9c-758fc9787f63")
 			(effects
 				(font
 					(size 1 1)
@@ -4256,10 +4256,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "edf789e5-05af-448a-af66-d5d16d8ef26f")
+			(uuid "2e503b97-edf7-4739-a8f2-024e18c6e485")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4267,10 +4267,10 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "63f1e6fc-e611-45b3-86bd-02315e6932d4")
+			(uuid "8ca66351-664c-4d07-a90f-6f95f45835c0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4278,7 +4278,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c52f88e3-1bf8-45f2-ba17-c0f14272e531")
@@ -4344,7 +4344,7 @@
 			(uuid "6a7406cc-a874-4f0c-95aa-50c5573af0ab")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "4a13b99e-f73d-480f-9d81-c87e7530f133")
 			(effects
@@ -4355,7 +4355,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.5975 0)
+			(at -0.5975 0 90)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4364,7 +4364,7 @@
 			(uuid "951125dc-572c-4a07-8497-158a2203b3d0")
 		)
 		(pad "2" smd roundrect
-			(at 0.5975 0)
+			(at 0.5975 0 90)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4388,11 +4388,11 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "deae3f6f-0e8f-49ef-88d1-e83f74b78d6b")
-		(at 155.5375 102.955)
+		(at 151.765 101.6 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R11"
-			(at 0 -1.17 0)
+			(at 2.54 0 90)
 			(layer "F.SilkS")
 			(uuid "97d02772-ca8a-4a70-b159-ff718b118e45")
 			(effects
@@ -4403,7 +4403,7 @@
 			)
 		)
 		(property "Value" "82"
-			(at 0 1.17 0)
+			(at -2.54 0 90)
 			(layer "F.Fab")
 			(uuid "39545f0f-f4cb-42b4-b36c-b04100dd0c02")
 			(effects
@@ -4414,7 +4414,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d9be41e1-818d-4a4e-a1c1-04426aaf1913")
@@ -4425,7 +4425,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "96c4fe68-9a6a-4c1d-8931-682f302076c4")
@@ -4436,7 +4436,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "2d25d7de-a992-432d-9e52-2f6317108ab6")
@@ -4460,16 +4460,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.167621 -0.38)
-			(end 0.167621 -0.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "919ba1e2-376b-497e-b34a-084052bce03a")
-		)
-		(fp_line
 			(start -0.167621 0.38)
 			(end 0.167621 0.38)
 			(stroke
@@ -4478,6 +4468,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "52b63fdb-15e3-45db-a7bc-7001c0362b35")
+		)
+		(fp_line
+			(start -0.167621 -0.38)
+			(end 0.167621 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "919ba1e2-376b-497e-b34a-084052bce03a")
 		)
 		(fp_rect
 			(start -1.11 -0.47)
@@ -4502,7 +4502,7 @@
 			(uuid "ee79f0a5-3de5-44d3-862d-6c165f16f076")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "8fc14b7d-8e58-4b00-b6fe-4ce61b9facce")
 			(effects
@@ -4513,7 +4513,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.5975 0)
+			(at -0.5975 0 270)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4522,7 +4522,7 @@
 			(uuid "4be592d2-9beb-4d4a-bdd2-d0b5840f0998")
 		)
 		(pad "2" smd roundrect
-			(at 0.5975 0)
+			(at 0.5975 0 270)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4546,13 +4546,13 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "f227e2b6-6238-45cd-9ea8-fc61ec3bb20e")
-		(at 137.795 100.415)
+		(at 144.78 101.6375 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R5"
-			(at 0 -1.17 0)
+			(at 2.5025 0 90)
 			(layer "F.SilkS")
-			(uuid "ec9fc72b-5a0a-43a8-ae51-7bb56dd45430")
+			(uuid "e7d70467-4f1a-4ebc-b070-e821faf4ed0b")
 			(effects
 				(font
 					(size 1 1)
@@ -4561,9 +4561,9 @@
 			)
 		)
 		(property "Value" "82"
-			(at 0 1.17 0)
+			(at -2.5775 0 90)
 			(layer "F.Fab")
-			(uuid "0e18dd9c-af5f-4722-8958-b7c9f1028510")
+			(uuid "0e585bb0-c74a-4d24-a9b0-f9e874f3cc9c")
 			(effects
 				(font
 					(size 1 1)
@@ -4572,10 +4572,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d4503340-65d6-4404-9588-c8f0d03ecca4")
+			(uuid "232ecf23-ab1a-4119-9661-4d6236e0078a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4583,10 +4583,10 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7b8ddc80-2ba8-4d5b-be24-46ea809e9778")
+			(uuid "037ff4c3-e90e-46a6-8a96-da4515d63567")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4594,7 +4594,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6ab8cd2c-7e08-44b4-80b2-c24ed47442e8")
@@ -4618,16 +4618,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.167621 -0.38)
-			(end 0.167621 -0.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "aa731092-4dc9-4aef-8c8a-c51ba2e3c3e3")
-		)
-		(fp_line
 			(start -0.167621 0.38)
 			(end 0.167621 0.38)
 			(stroke
@@ -4636,6 +4626,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "419cb009-71ea-4279-88f2-234643caffad")
+		)
+		(fp_line
+			(start -0.167621 -0.38)
+			(end 0.167621 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "aa731092-4dc9-4aef-8c8a-c51ba2e3c3e3")
 		)
 		(fp_rect
 			(start -1.11 -0.47)
@@ -4660,7 +4660,7 @@
 			(uuid "d97bad86-f511-42c4-b6cd-1d7fcdd80750")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "b0d68f6b-7562-4b0f-b97d-d3a9921e24b8")
 			(effects
@@ -4671,7 +4671,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.5975 0)
+			(at -0.5975 0 270)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4680,7 +4680,7 @@
 			(uuid "49e7ac87-7b9c-4adf-b00b-0cf315d6d8c3")
 		)
 		(pad "2" smd roundrect
-			(at 0.5975 0)
+			(at 0.5975 0 270)
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
