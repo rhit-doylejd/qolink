@@ -151,14 +151,14 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "Resistor_SMD:R_01005_0402Metric"
+	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "00053c0a-37d0-4566-9f52-22c9c98050db")
 		(at 157.1625 120.9 90)
-		(descr "Resistor SMD 01005 (0402 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.vishay.com/docs/20056/crcw01005e3.pdf)")
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
-			(at 1.905 0 90)
+			(at 0 -1.05 90)
 			(layer "F.SilkS")
 			(uuid "70f4eb63-ac2d-4f77-ae02-dd1acd87baa9")
 			(effects
@@ -169,7 +169,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 1 90)
+			(at 0 1.05 90)
 			(layer "F.Fab")
 			(uuid "378f045a-44c6-41fb-9d98-064d62ed58c7")
 			(effects
@@ -226,8 +226,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.6 -0.3)
-			(end 0.6 0.3)
+			(start -0.7 -0.35)
+			(end 0.7 0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -237,8 +237,8 @@
 			(uuid "33c481e5-b227-469c-894e-7c861395dc55")
 		)
 		(fp_rect
-			(start -0.2 -0.1)
-			(end 0.2 0.1)
+			(start -0.3 -0.15)
+			(end 0.3 0.15)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -248,7 +248,7 @@
 			(uuid "4731198b-fdf6-4a74-85e4-8893f17f55ef")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.62 90)
+			(at 0 -0.68 90)
 			(layer "F.Fab")
 			(uuid "3a6233d5-cfb2-4655-8a8e-3eadf5079de9")
 			(effects
@@ -259,22 +259,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.275 0 90)
-			(size 0.27 0.27)
-			(layers "F.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "2ce7bc6a-8532-4c60-8f40-d6e193906c29")
-		)
-		(pad "" smd roundrect
-			(at 0.275 0 90)
-			(size 0.27 0.27)
+			(at -0.345 0 90)
+			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "87969aa7-88f3-44fb-a847-8e99c6715f9a")
 		)
+		(pad "" smd roundrect
+			(at 0.345 0 90)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "2ce7bc6a-8532-4c60-8f40-d6e193906c29")
+		)
 		(pad "1" smd roundrect
-			(at -0.25 0 90)
-			(size 0.4 0.3)
+			(at -0.32 0 90)
+			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "VCC")
@@ -282,8 +282,8 @@
 			(uuid "ee7d73e6-e6ae-441f-8df0-32e7929681b3")
 		)
 		(pad "2" smd roundrect
-			(at 0.25 0 90)
-			(size 0.4 0.3)
+			(at 0.32 0 90)
+			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "/V_{bias}")
@@ -291,7 +291,7 @@
 			(uuid "d8c6b863-0b73-4d7c-a788-5d79fe450ac9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_01005_0402Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -303,14 +303,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_01005_0402Metric"
+	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "1026e596-eea2-4a5f-9194-b1fa5c6062f8")
 		(at 158.4325 120.9 -90)
-		(descr "Resistor SMD 01005 (0402 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.vishay.com/docs/20056/crcw01005e3.pdf)")
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at -1.905 0 90)
+			(at 0 -1.05 90)
 			(layer "F.SilkS")
 			(uuid "8aa2c589-811d-48c3-bfbf-c5dcc53f481b")
 			(effects
@@ -321,7 +321,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 1 90)
+			(at 0 1.05 90)
 			(layer "F.Fab")
 			(uuid "61cc0a9b-b71d-4604-b7dd-91c567a9eed6")
 			(effects
@@ -378,8 +378,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.6 -0.3)
-			(end 0.6 0.3)
+			(start -0.7 -0.35)
+			(end 0.7 0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -389,8 +389,8 @@
 			(uuid "2dd5fcbd-258d-45ce-b972-ee1aa68336dc")
 		)
 		(fp_rect
-			(start -0.2 -0.1)
-			(end 0.2 0.1)
+			(start -0.3 -0.15)
+			(end 0.3 0.15)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -400,7 +400,7 @@
 			(uuid "082f8b15-280a-44e2-8a45-9ab9276e96cf")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.62 90)
+			(at 0 -0.68 90)
 			(layer "F.Fab")
 			(uuid "4e432773-4b55-423c-b5e8-f316fbdc40f2")
 			(effects
@@ -411,22 +411,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.275 0 270)
-			(size 0.27 0.27)
-			(layers "F.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "29df37eb-fb1c-4d99-8946-dda6194390de")
-		)
-		(pad "" smd roundrect
-			(at 0.275 0 270)
-			(size 0.27 0.27)
+			(at -0.345 0 270)
+			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "11f4e0dd-698b-4ef9-a6d2-45a3096d33a3")
 		)
+		(pad "" smd roundrect
+			(at 0.345 0 270)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "29df37eb-fb1c-4d99-8946-dda6194390de")
+		)
 		(pad "1" smd roundrect
-			(at -0.25 0 270)
-			(size 0.4 0.3)
+			(at -0.32 0 270)
+			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "/V_{bias}")
@@ -434,8 +434,8 @@
 			(uuid "e8b583ed-73ce-4797-b7c1-93be13b8febf")
 		)
 		(pad "2" smd roundrect
-			(at 0.25 0 270)
-			(size 0.4 0.3)
+			(at 0.32 0 270)
+			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
@@ -443,7 +443,7 @@
 			(uuid "2a5d1848-bc8b-4a6b-a5ec-c36ec3cc3cb0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_01005_0402Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -975,14 +975,14 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "7b287d6c-0b34-485b-9964-4315c33a12c6")
 		(at 160.2225 124.46 180)
-		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "capacitor handsolder")
+		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "capacitor")
 		(property "Reference" "C1"
-			(at 1.4725 0 90)
+			(at 0 -1.05 0)
 			(layer "F.SilkS")
 			(uuid "629b23f1-51da-42fd-9f30-ffdd28c2c097")
 			(effects
@@ -1050,8 +1050,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 -0.35)
-			(end 0.88 0.35)
+			(start -0.7 -0.35)
+			(end 0.7 0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -1083,22 +1083,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0 180)
-			(size 0.458 0.36)
-			(layers "F.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "389b9c14-a4dc-4f5a-860e-83abb97e92d0")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0 180)
-			(size 0.458 0.36)
+			(at -0.345 0 180)
+			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "25812fcb-3485-4818-b399-24b25f68f9a5")
 		)
+		(pad "" smd roundrect
+			(at 0.345 0 180)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "389b9c14-a4dc-4f5a-860e-83abb97e92d0")
+		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 180)
-			(size 0.635 0.4)
+			(at -0.32 0 180)
+			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "VCC")
@@ -1106,8 +1106,8 @@
 			(uuid "e68078cf-d35e-4556-82ee-9cd2d1cf9f36")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 180)
-			(size 0.635 0.4)
+			(at 0.32 0 180)
+			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
@@ -1127,14 +1127,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "7c82c882-04a9-4e8f-bc95-5f5516a9659c")
 		(at 160.655 102.87 90)
-		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "JP1"
-			(at 0 -1.05 90)
+			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(uuid "d4c20e91-404a-4486-821e-f89016d86402")
 			(effects
@@ -1145,7 +1145,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 3.2125 1.05 90)
+			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "18622278-30b5-4a9d-9751-43eb0c3a6a59")
 			(effects
@@ -1201,9 +1201,29 @@
 		)
 		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.167621 -0.38)
+			(end 0.167621 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f0acf868-3d40-457f-be49-c4a296dae253")
+		)
+		(fp_line
+			(start -0.167621 0.38)
+			(end 0.167621 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7fc2edae-4f13-4d44-9615-3cdcb524c2eb")
+		)
 		(fp_rect
-			(start -0.88 -0.35)
-			(end 0.88 0.35)
+			(start -1.11 -0.47)
+			(end 1.11 0.47)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -1213,8 +1233,8 @@
 			(uuid "bf33b70b-1ede-46c0-963c-63aa2c4fc3b0")
 		)
 		(fp_rect
-			(start -0.3 -0.15)
-			(end 0.3 0.15)
+			(start -0.525 -0.27)
+			(end 0.525 0.27)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -1224,34 +1244,20 @@
 			(uuid "9a5a24d6-0d57-4ade-a4d6-1be3c386cc2c")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 90)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "9e399bfe-9e7b-4d50-99e5-dbe890e4a2ea")
 			(effects
 				(font
-					(size 0.25 0.25)
+					(size 0.26 0.26)
 					(thickness 0.04)
 				)
 			)
 		)
-		(pad "" smd roundrect
-			(at -0.4325 0 90)
-			(size 0.458 0.36)
-			(layers "F.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "2b20cd2e-e1c2-4a9c-87ea-72a2b88e07f1")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0 90)
-			(size 0.458 0.36)
-			(layers "F.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "687ffd19-04cc-4121-8dc6-9505fa6779cd")
-		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 90)
-			(size 0.635 0.4)
-			(layers "F.Cu" "F.Mask")
+			(at -0.5975 0 90)
+			(size 0.715 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/V_{bias}")
 			(pinfunction "A_1")
@@ -1259,9 +1265,9 @@
 			(uuid "57bb76ba-46af-43c1-8f70-c3a486c683d7")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 90)
-			(size 0.635 0.4)
-			(layers "F.Cu" "F.Mask")
+			(at 0.5975 0 90)
+			(size 0.715 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/center_tap")
 			(pinfunction "B_2")
@@ -1269,7 +1275,7 @@
 			(uuid "068ffe4d-41e3-4a21-8415-05c86e60c2f7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1866,14 +1872,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "a944fe45-5962-4579-bb54-2dd421d86239")
 		(at 160.2225 121.92)
-		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "capacitor handsolder")
+		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "capacitor")
 		(property "Reference" "C3"
-			(at 0 1.27 0)
+			(at 0 -1.05 0)
 			(layer "F.SilkS")
 			(uuid "e7cd5310-6c82-4928-aeba-55629927ac05")
 			(effects
@@ -1941,8 +1947,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 -0.35)
-			(end 0.88 0.35)
+			(start -0.7 -0.35)
+			(end 0.7 0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -1974,22 +1980,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0)
-			(size 0.458 0.36)
-			(layers "F.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "56be9a3f-1982-4a1a-a58d-f6622bec63d0")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0)
-			(size 0.458 0.36)
+			(at -0.345 0)
+			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "1414294d-68c0-4566-a33c-6a856e12f9e7")
 		)
+		(pad "" smd roundrect
+			(at 0.345 0)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "56be9a3f-1982-4a1a-a58d-f6622bec63d0")
+		)
 		(pad "1" smd roundrect
-			(at -0.4075 0)
-			(size 0.635 0.4)
+			(at -0.32 0)
+			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
@@ -1997,8 +2003,8 @@
 			(uuid "db13bf4d-e323-46e4-acd4-bfe89dcf57fb")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0)
-			(size 0.635 0.4)
+			(at 0.32 0)
+			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "/V_{bias}")
@@ -2176,14 +2182,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_01005_0402Metric"
+	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "bd619010-c0fb-4852-9fec-7c45527ecdc9")
 		(at 155.575 121.15 180)
-		(descr "Resistor SMD 01005 (0402 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.vishay.com/docs/20056/crcw01005e3.pdf)")
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at 0 -1 0)
+			(at 0 -1.05 0)
 			(layer "F.SilkS")
 			(uuid "7fb25f53-4a06-47e9-944a-bc7c5f1f7727")
 			(effects
@@ -2194,7 +2200,7 @@
 			)
 		)
 		(property "Value" "2.2k"
-			(at 0 1 0)
+			(at 0 1.05 0)
 			(layer "F.Fab")
 			(uuid "b04d3818-097b-4cba-8b51-365f70f2e882")
 			(effects
@@ -2251,8 +2257,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.6 -0.3)
-			(end 0.6 0.3)
+			(start -0.7 -0.35)
+			(end 0.7 0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -2262,8 +2268,8 @@
 			(uuid "28feb095-b9f9-46fd-817a-192b809c3748")
 		)
 		(fp_rect
-			(start -0.2 -0.1)
-			(end 0.2 0.1)
+			(start -0.3 -0.15)
+			(end 0.3 0.15)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -2273,7 +2279,7 @@
 			(uuid "b6349ddd-a000-4307-932c-5e5247ac4cab")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.62 0)
+			(at 0 -0.68 0)
 			(layer "F.Fab")
 			(uuid "4ea5cd17-7011-4d40-9fdf-d1fb302c7f80")
 			(effects
@@ -2284,22 +2290,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.275 0 180)
-			(size 0.27 0.27)
-			(layers "F.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "8a6f6b9c-e05e-469b-a36e-6a910b4ee246")
-		)
-		(pad "" smd roundrect
-			(at 0.275 0 180)
-			(size 0.27 0.27)
+			(at -0.345 0 180)
+			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "3fa3389f-8e8d-420e-9a2b-2d58ebb384b2")
 		)
+		(pad "" smd roundrect
+			(at 0.345 0 180)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "8a6f6b9c-e05e-469b-a36e-6a910b4ee246")
+		)
 		(pad "1" smd roundrect
-			(at -0.25 0 180)
-			(size 0.4 0.3)
+			(at -0.32 0 180)
+			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "VCC")
@@ -2307,8 +2313,8 @@
 			(uuid "a422b784-9b5f-473e-bff5-f88ab3e63e51")
 		)
 		(pad "2" smd roundrect
-			(at 0.25 0 180)
-			(size 0.4 0.3)
+			(at 0.32 0 180)
+			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "/~{link_en}")
@@ -2316,7 +2322,7 @@
 			(uuid "5621f11e-3fe7-40ee-bcfa-7827ec5652c3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_01005_0402Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2328,14 +2334,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "c02a0cd9-a6dd-49fa-b4c5-a7be8fd1f7bd")
 		(at 160.2225 125.73 180)
-		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "capacitor handsolder")
+		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "capacitor")
 		(property "Reference" "C10"
-			(at 0.2025 -1.27 0)
+			(at 0 -1.05 0)
 			(layer "F.SilkS")
 			(uuid "ed00d29b-eba8-48a7-8eb5-8fcfee7bdc56")
 			(effects
@@ -2346,7 +2352,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at -1.905 -1.27 0)
+			(at 0 1.05 0)
 			(layer "F.Fab")
 			(uuid "05f6dec6-2d92-4df5-bcb9-efb2a83be14c")
 			(effects
@@ -2403,8 +2409,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 -0.35)
-			(end 0.88 0.35)
+			(start -0.7 -0.35)
+			(end 0.7 0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -2436,22 +2442,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0 180)
-			(size 0.458 0.36)
-			(layers "F.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "db09e58b-c357-4ad0-b3a9-c5baa44d817e")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0 180)
-			(size 0.458 0.36)
+			(at -0.345 0 180)
+			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "eb9e3805-cfa8-4e6f-a1fa-5d14ea418614")
 		)
+		(pad "" smd roundrect
+			(at 0.345 0 180)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "db09e58b-c357-4ad0-b3a9-c5baa44d817e")
+		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 180)
-			(size 0.635 0.4)
+			(at -0.32 0 180)
+			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "VCC")
@@ -2459,8 +2465,8 @@
 			(uuid "c4279197-d594-434d-8516-e33910dd8b32")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 180)
-			(size 0.635 0.4)
+			(at 0.32 0 180)
+			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
@@ -2546,6 +2552,12 @@
 		(path "/6b5a52c9-9f19-4d02-9fc8-3cca90f52cc5")
 		(sheetname "/")
 		(sheetfile "qolink_board.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5085,14 +5097,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "B.Cu")
 		(uuid "0762daf1-c3fc-4dbf-b24c-3256c390dfd2")
 		(at 146.05 98.425 90)
-		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "resistor handsolder")
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "resistor")
 		(property "Reference" "R17"
-			(at 0 2.54 270)
+			(at 0 1.05 90)
 			(layer "B.SilkS")
 			(uuid "91815672-8015-411f-baa6-7215a7ec90bb")
 			(effects
@@ -5165,8 +5177,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -0.7 0.35)
+			(end 0.7 -0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -5199,22 +5211,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0 90)
-			(size 0.458 0.36)
+			(at -0.345 0 90)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "31d38a50-534c-4873-bca6-d05e51297226")
 		)
 		(pad "" smd roundrect
-			(at 0.4325 0 90)
-			(size 0.458 0.36)
+			(at 0.345 0 90)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "c3c1f115-d2b4-4249-9d5d-128992ad8a5a")
 		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 90)
-			(size 0.635 0.4)
+			(at -0.32 0 90)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1--IN{slash}A)")
@@ -5222,8 +5234,8 @@
 			(uuid "edcb2b35-f1ac-43d0-82b4-21845c959509")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 90)
-			(size 0.635 0.4)
+			(at 0.32 0 90)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(C7-Pad2)")
@@ -5243,14 +5255,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "B.Cu")
 		(uuid "07d75129-8b6e-4610-b31e-efb507386c81")
 		(at 146.05 100.33 180)
-		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "resistor handsolder")
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "resistor")
 		(property "Reference" "R21"
-			(at 0 -1.27 0)
+			(at 0 1.05 0)
 			(layer "B.SilkS")
 			(uuid "9c954474-e017-4d03-ac15-73b26f40c7e6")
 			(effects
@@ -5262,7 +5274,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 0.22 0)
+			(at 0 -1.05 0)
 			(layer "B.Fab")
 			(uuid "ba307b99-4395-4d09-9fcd-54cfb30fa7b1")
 			(effects
@@ -5323,8 +5335,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -0.7 0.35)
+			(end 0.7 -0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -5357,22 +5369,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0 180)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "8197428d-603c-44b4-92bb-c7c1f9121f3f")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0 180)
-			(size 0.458 0.36)
+			(at -0.345 0 180)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "599adf42-6354-47e4-a440-5f0fa250c240")
 		)
+		(pad "" smd roundrect
+			(at 0.345 0 180)
+			(size 0.318 0.36)
+			(layers "B.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "8197428d-603c-44b4-92bb-c7c1f9121f3f")
+		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 180)
-			(size 0.635 0.4)
+			(at -0.32 0 180)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1--IN{slash}A)")
@@ -5380,8 +5392,8 @@
 			(uuid "239304d8-7d52-4363-a973-a63ed9f5cc84")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 180)
-			(size 0.635 0.4)
+			(at 0.32 0 180)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "/V_{bias}")
@@ -5401,14 +5413,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_01005_0402Metric"
+	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "10e5dfc6-304a-4276-98e8-7da2ccea2b28")
 		(at 143.51 96.52)
-		(descr "Resistor SMD 01005 (0402 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.vishay.com/docs/20056/crcw01005e3.pdf)")
-		(tags "resistor")
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor handsolder")
 		(property "Reference" "R13"
-			(at -1.905 -0.635 0)
+			(at 0 1.17 0)
 			(layer "B.SilkS")
 			(uuid "009837c8-bf88-4ca8-bfac-477b9cf81676")
 			(effects
@@ -5420,7 +5432,7 @@
 			)
 		)
 		(property "Value" "51"
-			(at 0 0.95 0)
+			(at 0 -1.17 0)
 			(layer "B.Fab")
 			(uuid "f2fb12c0-9a96-4ad3-a02e-d66219a3b752")
 			(effects
@@ -5480,9 +5492,29 @@
 		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.167621 -0.38)
+			(end 0.167621 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "0213a798-9ab4-4fa6-8860-16a2cbb69b23")
+		)
+		(fp_line
+			(start -0.167621 0.38)
+			(end 0.167621 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "4f515aef-10ee-4585-849d-378e2a8267db")
+		)
 		(fp_rect
-			(start -0.6 0.3)
-			(end 0.6 -0.3)
+			(start -1.11 0.47)
+			(end 1.11 -0.47)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -5492,8 +5524,8 @@
 			(uuid "e1315709-662b-44a9-8e42-626d6900b972")
 		)
 		(fp_rect
-			(start -0.2 0.1)
-			(end 0.2 -0.1)
+			(start -0.525 0.27)
+			(end 0.525 -0.27)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -5503,51 +5535,37 @@
 			(uuid "078a8a7f-f4d7-4ac4-a584-be85d49926fa")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0.62 0)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "e905ae63-56ee-447b-9113-a7f23fad1fcd")
 			(effects
 				(font
-					(size 0.25 0.25)
+					(size 0.26 0.26)
 					(thickness 0.04)
 				)
 				(justify mirror)
 			)
 		)
-		(pad "" smd roundrect
-			(at -0.275 0)
-			(size 0.27 0.27)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "c5ecd930-8428-44f6-a450-a0be6a099ade")
-		)
-		(pad "" smd roundrect
-			(at 0.275 0)
-			(size 0.27 0.27)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "959f6d93-ab48-43b0-8cf8-f871bc4f30ba")
-		)
 		(pad "1" smd roundrect
-			(at -0.25 0)
-			(size 0.4 0.3)
-			(layers "B.Cu" "B.Mask")
+			(at -0.5975 0)
+			(size 0.715 0.64)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(C6-Pad2)")
 			(pintype "passive")
 			(uuid "97b87e0d-9ce3-4d8d-9b02-0c12dc354e2b")
 		)
 		(pad "2" smd roundrect
-			(at 0.25 0)
-			(size 0.4 0.3)
-			(layers "B.Cu" "B.Mask")
+			(at 0.5975 0)
+			(size 0.715 0.64)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(C4-Pad1)")
 			(pintype "passive")
 			(uuid "b1cb6188-0ba4-435e-97ac-0b752bcff394")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_01005_0402Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5559,14 +5577,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "B.Cu")
 		(uuid "14b7afad-1036-4bfe-bbb4-4d615611a405")
 		(at 143.51 100.33)
-		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "resistor handsolder")
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "resistor")
 		(property "Reference" "R20"
-			(at 0 1.27 0)
+			(at 0 1.05 0)
 			(layer "B.SilkS")
 			(uuid "bd43201e-bb3c-4304-a8c3-8461924ecd54")
 			(effects
@@ -5639,8 +5657,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -0.7 0.35)
+			(end 0.7 -0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -5673,22 +5691,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "5188e0af-55c6-4119-bd77-e48e7b233239")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0)
-			(size 0.458 0.36)
+			(at -0.345 0)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "d1ccfb4e-30e2-40d4-a42e-22d6a9be2e1e")
 		)
+		(pad "" smd roundrect
+			(at 0.345 0)
+			(size 0.318 0.36)
+			(layers "B.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "5188e0af-55c6-4119-bd77-e48e7b233239")
+		)
 		(pad "1" smd roundrect
-			(at -0.4075 0)
-			(size 0.635 0.4)
+			(at -0.32 0)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-+IN{slash}A)")
@@ -5696,8 +5714,8 @@
 			(uuid "add08fe8-2599-41c4-922d-b1df2080984f")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0)
-			(size 0.635 0.4)
+			(at 0.32 0)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "/V_{bias}")
@@ -6152,14 +6170,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_01005_0402Metric"
+	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "4e9383e0-e1cd-400a-a498-99d84e415c0d")
 		(at 156.21 96.535 180)
-		(descr "Resistor SMD 01005 (0402 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.vishay.com/docs/20056/crcw01005e3.pdf)")
-		(tags "resistor")
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor handsolder")
 		(property "Reference" "R15"
-			(at -1.905 0.65 0)
+			(at 0 1.17 0)
 			(layer "B.SilkS")
 			(uuid "6783333c-485f-4b34-9bde-5cce9529d27a")
 			(effects
@@ -6171,7 +6189,7 @@
 			)
 		)
 		(property "Value" "51"
-			(at 0 -1.915 0)
+			(at 0 -1.17 0)
 			(layer "B.Fab")
 			(uuid "b1c84a54-e5ee-47e5-b384-4956ee3b9b75")
 			(effects
@@ -6231,9 +6249,29 @@
 		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.167621 0.38)
+			(end 0.167621 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "f9360c39-ad6d-4fb8-8b7c-d0bdfbcfd160")
+		)
+		(fp_line
+			(start -0.167621 -0.38)
+			(end 0.167621 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "897f6681-1a8b-4b18-a60b-db41c6c0e52c")
+		)
 		(fp_rect
-			(start -0.6 0.3)
-			(end 0.6 -0.3)
+			(start -1.11 0.47)
+			(end 1.11 -0.47)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -6243,8 +6281,8 @@
 			(uuid "3cba95d0-d483-45bb-b932-4b6c6ae2898f")
 		)
 		(fp_rect
-			(start -0.2 0.1)
-			(end 0.2 -0.1)
+			(start -0.525 0.27)
+			(end 0.525 -0.27)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -6254,51 +6292,37 @@
 			(uuid "24a0c625-3dd3-47e9-afac-827c2f19d592")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0.62 0)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "6db8d0f5-fcac-4a35-a0bd-a3e77a3a38f6")
 			(effects
 				(font
-					(size 0.25 0.25)
+					(size 0.26 0.26)
 					(thickness 0.04)
 				)
 				(justify mirror)
 			)
 		)
-		(pad "" smd roundrect
-			(at -0.275 0 180)
-			(size 0.27 0.27)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "4e6eb697-0aab-4281-98a1-7dc5b6fa0556")
-		)
-		(pad "" smd roundrect
-			(at 0.275 0 180)
-			(size 0.27 0.27)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "6ca8a633-1cff-49fa-9cb1-4c23e67b707e")
-		)
 		(pad "1" smd roundrect
-			(at -0.25 0 180)
-			(size 0.4 0.3)
-			(layers "B.Cu" "B.Mask")
+			(at -0.5975 0 180)
+			(size 0.715 0.64)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(C9-Pad2)")
 			(pintype "passive")
 			(uuid "ef3707c3-a56d-40af-99e9-94880e83de70")
 		)
 		(pad "2" smd roundrect
-			(at 0.25 0 180)
-			(size 0.4 0.3)
-			(layers "B.Cu" "B.Mask")
+			(at 0.5975 0 180)
+			(size 0.715 0.64)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(C5-Pad1)")
 			(pintype "passive")
 			(uuid "3a9629c8-2bf9-4c08-92c7-1bd4b0709082")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_01005_0402Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6310,12 +6334,12 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "B.Cu")
 		(uuid "534c2fd2-ca79-4ecd-a2b6-494c34a38c0b")
 		(at 156.0075 100.33 180)
-		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "resistor handsolder")
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "resistor")
 		(property "Reference" "R23"
 			(at 0 1.05 0)
 			(layer "B.SilkS")
@@ -6352,7 +6376,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small US symbol"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6381,11 +6405,17 @@
 		(path "/feb2a2d1-8aa7-4a27-bae6-0cdb023bde14")
 		(sheetname "/")
 		(sheetfile "qolink_board.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -0.7 0.35)
+			(end 0.7 -0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -6418,22 +6448,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0 180)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "fee74c6d-d8fb-4894-b3d8-afe1cdd05de5")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0 180)
-			(size 0.458 0.36)
+			(at -0.345 0 180)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "2a0dc86c-93be-4016-ae6a-b393b84c5bba")
 		)
+		(pad "" smd roundrect
+			(at 0.345 0 180)
+			(size 0.318 0.36)
+			(layers "B.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "fee74c6d-d8fb-4894-b3d8-afe1cdd05de5")
+		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 180)
-			(size 0.635 0.4)
+			(at -0.32 0 180)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1--IN{slash}B)")
@@ -6441,8 +6471,8 @@
 			(uuid "06cb6ecd-305b-444d-a155-86830be1a549")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 180)
-			(size 0.635 0.4)
+			(at 0.32 0 180)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "/V_{bias}")
@@ -6462,14 +6492,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "B.Cu")
 		(uuid "590524a1-a239-4f50-872c-18864ceb8eb1")
 		(at 153.67 98.4 90)
-		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "resistor handsolder")
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "resistor")
 		(property "Reference" "R18"
-			(at -0.025 -2.54 270)
+			(at 0 1.05 90)
 			(layer "B.SilkS")
 			(uuid "cb33cc61-1619-4453-815c-44a59dd967f1")
 			(effects
@@ -6542,8 +6572,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -0.7 0.35)
+			(end 0.7 -0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -6576,22 +6606,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0 90)
-			(size 0.458 0.36)
+			(at -0.345 0 90)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "d95031f2-2763-4756-a776-cb6fec2d0871")
 		)
 		(pad "" smd roundrect
-			(at 0.4325 0 90)
-			(size 0.458 0.36)
+			(at 0.345 0 90)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "adc48498-d5eb-4da9-894f-48814928767f")
 		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 90)
-			(size 0.635 0.4)
+			(at -0.32 0 90)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-+IN{slash}B)")
@@ -6599,8 +6629,8 @@
 			(uuid "fe1dca15-883f-4cda-af3d-5affb4893386")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 90)
-			(size 0.635 0.4)
+			(at 0.32 0 90)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(C8-Pad2)")
@@ -6620,14 +6650,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "B.Cu")
 		(uuid "722dc3e9-0925-428d-906d-77181086107e")
 		(at 154.94 107.7225 -90)
-		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "capacitor handsolder")
+		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "capacitor")
 		(property "Reference" "C2"
-			(at 0 -2.54 270)
+			(at 0 1.05 90)
 			(layer "B.SilkS")
 			(uuid "e64247ce-ac1f-44e5-a9b2-8130fbb235c7")
 			(effects
@@ -6639,7 +6669,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 -1.279876 270)
+			(at 0 -1.05 90)
 			(layer "B.Fab")
 			(uuid "11b885ae-dda9-4ef9-8b10-614fe8a8b33e")
 			(effects
@@ -6700,8 +6730,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -0.7 0.35)
+			(end 0.7 -0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -6734,22 +6764,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0 270)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "729dae09-6ca3-4c1a-b5e2-fb53bd5dd915")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0 270)
-			(size 0.458 0.36)
+			(at -0.345 0 270)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "340c1b25-a6b8-41d5-b9cc-619cb153e84e")
 		)
+		(pad "" smd roundrect
+			(at 0.345 0 270)
+			(size 0.318 0.36)
+			(layers "B.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "729dae09-6ca3-4c1a-b5e2-fb53bd5dd915")
+		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 270)
-			(size 0.635 0.4)
+			(at -0.32 0 270)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "VCC")
@@ -6757,8 +6787,8 @@
 			(uuid "b2652788-cd5f-41aa-a84c-ea05bc3d6151")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 270)
-			(size 0.635 0.4)
+			(at 0.32 0 270)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
@@ -6778,14 +6808,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "B.Cu")
 		(uuid "73abbd8b-9ef1-4f99-b68b-e1606f25273b")
 		(at 156.21 98.4 90)
-		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "resistor handsolder")
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "resistor")
 		(property "Reference" "R19"
-			(at -0.025 2.54 90)
+			(at 0 1.05 90)
 			(layer "B.SilkS")
 			(uuid "cd9dd01c-6873-474c-af74-bb08e8a29186")
 			(effects
@@ -6797,7 +6827,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 1.905 0 90)
+			(at 0 -1.05 90)
 			(layer "B.Fab")
 			(uuid "1707a348-5b87-470d-a98b-85c0002c9809")
 			(effects
@@ -6858,8 +6888,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -0.7 0.35)
+			(end 0.7 -0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -6892,22 +6922,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0 90)
-			(size 0.458 0.36)
+			(at -0.345 0 90)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "5c2ce488-b93d-451d-ad6e-3720a7372c0d")
 		)
 		(pad "" smd roundrect
-			(at 0.4325 0 90)
-			(size 0.458 0.36)
+			(at 0.345 0 90)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "2bae7eab-8f6c-405e-9fb8-59555feea5f5")
 		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 90)
-			(size 0.635 0.4)
+			(at -0.32 0 90)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1--IN{slash}B)")
@@ -6915,8 +6945,8 @@
 			(uuid "39f27254-8554-49a0-b14e-6aa7fbd44310")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 90)
-			(size 0.635 0.4)
+			(at 0.32 0 90)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(C9-Pad2)")
@@ -6936,14 +6966,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_01005_0402Metric"
+	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "74a9e41c-8f86-41f5-b58d-ebcf41b3c789")
 		(at 153.67 96.535)
-		(descr "Resistor SMD 01005 (0402 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.vishay.com/docs/20056/crcw01005e3.pdf)")
-		(tags "resistor")
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor handsolder")
 		(property "Reference" "R14"
-			(at -1.905 -0.65 0)
+			(at 0 1.17 0)
 			(layer "B.SilkS")
 			(uuid "48b1d3be-4033-4bda-8f7f-d0507f8218b5")
 			(effects
@@ -6955,7 +6985,7 @@
 			)
 		)
 		(property "Value" "51"
-			(at 0 1.255 0)
+			(at 0 -1.17 0)
 			(layer "B.Fab")
 			(uuid "7a9081be-eee6-4f25-9f8c-5a8be20abd6c")
 			(effects
@@ -7015,9 +7045,29 @@
 		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.167621 -0.38)
+			(end 0.167621 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "119d39a3-f6b8-48f9-b47c-d5d5cac60dc7")
+		)
+		(fp_line
+			(start -0.167621 0.38)
+			(end 0.167621 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "8b1b731b-42b0-48e9-aaa6-3df1d686a4dd")
+		)
 		(fp_rect
-			(start -0.6 0.3)
-			(end 0.6 -0.3)
+			(start -1.11 0.47)
+			(end 1.11 -0.47)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -7027,8 +7077,8 @@
 			(uuid "4d4efde4-42ae-42ce-ab22-39b5c94bda6f")
 		)
 		(fp_rect
-			(start -0.2 0.1)
-			(end 0.2 -0.1)
+			(start -0.525 0.27)
+			(end 0.525 -0.27)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -7038,51 +7088,37 @@
 			(uuid "d062d30b-434f-4386-ac6c-6517d1e1f73e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0.5 0)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "b929ba42-43d6-499a-b18d-f0412b6920de")
 			(effects
 				(font
-					(size 0.25 0.25)
+					(size 0.26 0.26)
 					(thickness 0.04)
 				)
 				(justify mirror)
 			)
 		)
-		(pad "" smd roundrect
-			(at -0.275 0)
-			(size 0.27 0.27)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "1160c15a-53b9-4fd9-93a1-781a83560c9a")
-		)
-		(pad "" smd roundrect
-			(at 0.275 0)
-			(size 0.27 0.27)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "20c963eb-548f-4cb9-bed5-b426e1c83303")
-		)
 		(pad "1" smd roundrect
-			(at -0.25 0)
-			(size 0.4 0.3)
-			(layers "B.Cu" "B.Mask")
+			(at -0.5975 0)
+			(size 0.715 0.64)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(C8-Pad2)")
 			(pintype "passive")
 			(uuid "dd6cbde2-dfb3-4a79-bd29-0795db8c3e3f")
 		)
 		(pad "2" smd roundrect
-			(at 0.25 0)
-			(size 0.4 0.3)
-			(layers "B.Cu" "B.Mask")
+			(at 0.5975 0)
+			(size 0.715 0.64)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(C5-Pad1)")
 			(pintype "passive")
 			(uuid "9907a87f-6f5a-470d-b2c6-5e75030781f8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_01005_0402Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7094,14 +7130,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "8818cbc1-e83d-4c41-a736-a1544e5181bb")
 		(at 142.24 98.425 90)
-		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C6"
-			(at 0.4075 -2.54 270)
+			(at 0 1.16 90)
 			(layer "B.SilkS")
 			(uuid "65d0d73d-47c3-4b22-818c-7ad46ac7b0d1")
 			(effects
@@ -7112,8 +7148,8 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "40pF"
-			(at 0 -1.05 90)
+		(property "Value" "39pF"
+			(at 0 -1.16 90)
 			(layer "B.Fab")
 			(uuid "d67ba49d-b96b-48fa-baec-8d106480b55c")
 			(effects
@@ -7173,9 +7209,29 @@
 		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.115835 -0.36)
+			(end 0.115835 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "bbd1ed54-4804-4b92-b81e-2cf98a93a666")
+		)
+		(fp_line
+			(start -0.115835 0.36)
+			(end 0.115835 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "182fadcd-9253-4270-9987-76d26be5bfdd")
+		)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -1.09 0.46)
+			(end 1.09 -0.46)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -7185,8 +7241,8 @@
 			(uuid "8e11f779-b5bd-4ad0-b741-344610a0ed21")
 		)
 		(fp_rect
-			(start -0.3 0.15)
-			(end 0.3 -0.15)
+			(start -0.5 0.25)
+			(end 0.5 -0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -7196,7 +7252,7 @@
 			(uuid "b9a9a3a5-329b-47fb-85e0-2d35d37e6ee1")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0.68 90)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(uuid "d98cc0a4-7315-4e43-aca9-7629b0bf8864")
 			(effects
@@ -7207,40 +7263,26 @@
 				(justify mirror)
 			)
 		)
-		(pad "" smd roundrect
-			(at -0.4325 0 90)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "e7e94f3b-1447-48a3-85ee-5cfc8b90972f")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0 90)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "dc39da74-5387-4894-b4ea-0b75b4615211")
-		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 90)
-			(size 0.635 0.4)
-			(layers "B.Cu" "B.Mask")
+			(at -0.5675 0 90)
+			(size 0.735 0.62)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-+IN{slash}A)")
 			(pintype "passive")
 			(uuid "502de74e-bb69-424e-9544-e93f0961b061")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 90)
-			(size 0.635 0.4)
-			(layers "B.Cu" "B.Mask")
+			(at 0.5675 0 90)
+			(size 0.735 0.62)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(C6-Pad2)")
 			(pintype "passive")
 			(uuid "82e610a9-ee83-449a-964c-9dc8c0f6d379")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7252,14 +7294,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "B.Cu")
 		(uuid "974e8f55-b0b0-426e-a6f4-064b9374fa39")
 		(at 153.8975 100.33)
-		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "resistor handsolder")
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "resistor")
 		(property "Reference" "R22"
-			(at 0 1.27 0)
+			(at 0 1.05 0)
 			(layer "B.SilkS")
 			(uuid "9cc16dc5-773a-4640-8592-cd8250e8dc9d")
 			(effects
@@ -7271,7 +7313,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0.0975 -1.25 0)
+			(at 0 -1.05 0)
 			(layer "B.Fab")
 			(uuid "5eda951b-c9b2-44f6-8c10-f0c1a9dffd43")
 			(effects
@@ -7332,8 +7374,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -0.7 0.35)
+			(end 0.7 -0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -7366,22 +7408,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0)
-			(size 0.458 0.36)
+			(at -0.345 0)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "8e419154-a360-4be8-bb02-232915480f42")
 		)
 		(pad "" smd roundrect
-			(at 0.4325 0)
-			(size 0.458 0.36)
+			(at 0.345 0)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "85370013-e864-404c-9f5b-9d2996d4ce83")
 		)
 		(pad "1" smd roundrect
-			(at -0.4075 0)
-			(size 0.635 0.4)
+			(at -0.32 0)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-+IN{slash}B)")
@@ -7389,8 +7431,8 @@
 			(uuid "e63a0b1c-b57b-457b-bd23-695b07a25005")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0)
-			(size 0.635 0.4)
+			(at 0.32 0)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "/V_{bias}")
@@ -7410,14 +7452,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "B.Cu")
 		(uuid "9904eb33-6c14-41a0-81b3-a35148755d2e")
 		(at 143.51 98.425 90)
-		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "resistor handsolder")
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "resistor")
 		(property "Reference" "R16"
-			(at 0 -2.54 270)
+			(at 0 1.05 90)
 			(layer "B.SilkS")
 			(uuid "a350f5f6-f637-4bc6-8ae5-b270f497fa7b")
 			(effects
@@ -7490,8 +7532,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -0.7 0.35)
+			(end 0.7 -0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -7524,22 +7566,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0 90)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "a647f860-a584-4786-bd17-12c1ee254b4d")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0 90)
-			(size 0.458 0.36)
+			(at -0.345 0 90)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "b6a437c6-8857-4a3d-84e5-4c0046e0d5f4")
 		)
+		(pad "" smd roundrect
+			(at 0.345 0 90)
+			(size 0.318 0.36)
+			(layers "B.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "a647f860-a584-4786-bd17-12c1ee254b4d")
+		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 90)
-			(size 0.635 0.4)
+			(at -0.32 0 90)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-+IN{slash}A)")
@@ -7547,8 +7589,8 @@
 			(uuid "ad57bf75-51b0-4617-8884-73529483fad9")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 90)
-			(size 0.635 0.4)
+			(at 0.32 0 90)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(C6-Pad2)")
@@ -7568,14 +7610,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "a475d8a4-b4e8-4c98-ae8f-c356be29105e")
 		(at 157.48 98.4 90)
-		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C9"
-			(at 0.4075 2.54 270)
+			(at 0 1.16 90)
 			(layer "B.SilkS")
 			(uuid "929379d1-2bbc-43d9-a2e3-4dcb1d77be5b")
 			(effects
@@ -7586,8 +7628,8 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "40pF"
-			(at 2.54 0 90)
+		(property "Value" "39pF"
+			(at 0 -1.16 90)
 			(layer "B.Fab")
 			(uuid "491071d1-ab62-4eb9-b55c-968159b18437")
 			(effects
@@ -7647,9 +7689,29 @@
 		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.115835 -0.36)
+			(end 0.115835 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "9e715ec9-abcb-421f-bc1c-e15e9586d150")
+		)
+		(fp_line
+			(start -0.115835 0.36)
+			(end 0.115835 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "c8819380-0635-478b-b834-43f365b495ea")
+		)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -1.09 0.46)
+			(end 1.09 -0.46)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -7659,8 +7721,8 @@
 			(uuid "dff94dee-91b5-4a54-9940-abf2bec56557")
 		)
 		(fp_rect
-			(start -0.3 0.15)
-			(end 0.3 -0.15)
+			(start -0.5 0.25)
+			(end 0.5 -0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -7670,7 +7732,7 @@
 			(uuid "42774be6-1c7e-43be-89aa-f26721b2a7fc")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0.68 90)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(uuid "3cce6f3d-e924-4ede-a868-7ebe824c8d63")
 			(effects
@@ -7681,40 +7743,26 @@
 				(justify mirror)
 			)
 		)
-		(pad "" smd roundrect
-			(at -0.4325 0 90)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "9b1bc677-c41b-4861-a7d6-2f5dea5e9ae4")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0 90)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "68568198-d257-41f5-9397-15d3b2143009")
-		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 90)
-			(size 0.635 0.4)
-			(layers "B.Cu" "B.Mask")
+			(at -0.5675 0 90)
+			(size 0.735 0.62)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1--IN{slash}B)")
 			(pintype "passive")
 			(uuid "e96292c6-640e-4f48-a0ea-9fd651929434")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 90)
-			(size 0.635 0.4)
-			(layers "B.Cu" "B.Mask")
+			(at 0.5675 0 90)
+			(size 0.735 0.62)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(C9-Pad2)")
 			(pintype "passive")
 			(uuid "c33c7496-a086-450f-8362-f7281426d079")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8184,14 +8232,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "B.Cu")
 		(uuid "c78c684f-a80e-4bf3-8042-9562df1f96f7")
 		(at 154.94 96.9525 -90)
-		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "capacitor handsolder")
+		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "capacitor")
 		(property "Reference" "C5"
-			(at -1.7025 0 0)
+			(at 0 1.05 90)
 			(layer "B.SilkS")
 			(uuid "19245a1a-0661-4e75-9cb1-2f768a434b85")
 			(effects
@@ -8203,7 +8251,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at -0.9125 0 90)
+			(at 0 -1.05 90)
 			(layer "B.Fab")
 			(uuid "47b2c03f-cfde-428e-9079-feac40aa426a")
 			(effects
@@ -8264,8 +8312,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -0.7 0.35)
+			(end 0.7 -0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -8286,7 +8334,7 @@
 			(uuid "b4f10aff-4594-4169-8ccd-0b5b61cf2040")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0.16 0.635 90)
+			(at 0 0.68 90)
 			(layer "B.Fab")
 			(uuid "ec5df8a7-3365-4597-b55d-b62179aff5ca")
 			(effects
@@ -8298,22 +8346,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0 270)
-			(size 0.458 0.36)
+			(at -0.345 0 270)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "e751d988-8f69-4c98-a089-d46f033d6226")
 		)
 		(pad "" smd roundrect
-			(at 0.4325 0 270)
-			(size 0.458 0.36)
+			(at 0.345 0 270)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "9092b6b2-6439-4e4e-8892-1a5c3f686f1e")
 		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 270)
-			(size 0.635 0.4)
+			(at -0.32 0 270)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(C5-Pad1)")
@@ -8321,8 +8369,8 @@
 			(uuid "ba0101d1-a1ab-4cd7-9989-2c66d126b45b")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 270)
-			(size 0.635 0.4)
+			(at 0.32 0 270)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
@@ -8342,14 +8390,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "B.Cu")
 		(uuid "ca0ab084-5a51-4c21-a88d-9c6d3f3328fc")
 		(at 144.78 96.9275 -90)
-		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "capacitor handsolder")
+		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "capacitor")
 		(property "Reference" "C4"
-			(at -1.6775 0 0)
+			(at 0 1.05 90)
 			(layer "B.SilkS")
 			(uuid "30e39de5-9486-4a27-aeea-1d40b8787ffc")
 			(effects
@@ -8361,7 +8409,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at -0.8625 0 90)
+			(at 0 -1.05 90)
 			(layer "B.Fab")
 			(uuid "0d66c5c2-b639-4c99-80d1-b4263dbafc5d")
 			(effects
@@ -8422,8 +8470,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -0.7 0.35)
+			(end 0.7 -0.35)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -8456,22 +8504,22 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.4325 0 270)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "90bf1850-de87-40ee-9057-649dbee6aa46")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0 270)
-			(size 0.458 0.36)
+			(at -0.345 0 270)
+			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "f0ea9834-290f-451f-8038-c4d65da63776")
 		)
+		(pad "" smd roundrect
+			(at 0.345 0 270)
+			(size 0.318 0.36)
+			(layers "B.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "90bf1850-de87-40ee-9057-649dbee6aa46")
+		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 270)
-			(size 0.635 0.4)
+			(at -0.32 0 270)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(C4-Pad1)")
@@ -8479,8 +8527,8 @@
 			(uuid "fbe3d055-d6c6-45dc-b623-5f9ce9801bd6")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 270)
-			(size 0.635 0.4)
+			(at 0.32 0 270)
+			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
@@ -8500,14 +8548,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "da39e404-42d8-45c2-8222-d35c9e14b685")
 		(at 152.4 98.4 90)
-		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C8"
-			(at -2.565 -1.27 90)
+			(at 0 1.16 90)
 			(layer "B.SilkS")
 			(uuid "7e631a56-017d-4869-8fd6-07c3ae475999")
 			(effects
@@ -8518,8 +8566,8 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "40pF"
-			(at 0 -1.05 90)
+		(property "Value" "39pF"
+			(at 0 -1.16 90)
 			(layer "B.Fab")
 			(uuid "d0d6e1ed-3c90-4974-a170-1433cd39b5b0")
 			(effects
@@ -8579,9 +8627,29 @@
 		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.115835 -0.36)
+			(end 0.115835 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "6e599809-d817-41a3-b70a-462c14736e8e")
+		)
+		(fp_line
+			(start -0.115835 0.36)
+			(end 0.115835 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "77fa17cb-6175-428c-9bf9-8dc6b8833988")
+		)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -1.09 0.46)
+			(end 1.09 -0.46)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -8591,8 +8659,8 @@
 			(uuid "41570e41-41dc-4ffc-8d0d-d5f95308d345")
 		)
 		(fp_rect
-			(start -0.3 0.15)
-			(end 0.3 -0.15)
+			(start -0.5 0.25)
+			(end 0.5 -0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -8602,7 +8670,7 @@
 			(uuid "b14b523f-b5c3-4b7a-a7df-b16a7a77cd03")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0.68 90)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(uuid "a8a9b4ec-522c-46ca-bde8-a4578f5098f8")
 			(effects
@@ -8613,40 +8681,26 @@
 				(justify mirror)
 			)
 		)
-		(pad "" smd roundrect
-			(at -0.4325 0 90)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "f7d6b7bc-b0f4-4c0c-b571-0dc6301181c6")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0 90)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "5d3e6403-1f15-4497-85c1-a2ed54838dd2")
-		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 90)
-			(size 0.635 0.4)
-			(layers "B.Cu" "B.Mask")
+			(at -0.5675 0 90)
+			(size 0.735 0.62)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-+IN{slash}B)")
 			(pintype "passive")
 			(uuid "b01fa16f-0e28-4963-88f9-703b10eae0f2")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 90)
-			(size 0.635 0.4)
-			(layers "B.Cu" "B.Mask")
+			(at 0.5675 0 90)
+			(size 0.735 0.62)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(C8-Pad2)")
 			(pintype "passive")
 			(uuid "c5a45589-7605-47fa-9ce7-2b8f30f919bf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9115,14 +9169,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_01005_0402Metric"
+	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "e31b9073-85de-448f-a9e6-bf5504b4e9ec")
 		(at 146.05 96.52 180)
-		(descr "Resistor SMD 01005 (0402 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.vishay.com/docs/20056/crcw01005e3.pdf)")
-		(tags "resistor")
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor handsolder")
 		(property "Reference" "R12"
-			(at -1.905 0.635 0)
+			(at 0 1.17 0)
 			(layer "B.SilkS")
 			(uuid "f1824af1-759b-4b1e-8178-0f56209f58f2")
 			(effects
@@ -9134,7 +9188,7 @@
 			)
 		)
 		(property "Value" "51"
-			(at 0 -1.94 0)
+			(at 0 -1.17 0)
 			(layer "B.Fab")
 			(uuid "973d9641-6b29-4bfc-b24a-82d7892ab75f")
 			(effects
@@ -9194,9 +9248,29 @@
 		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.167621 0.38)
+			(end 0.167621 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "7376be77-abd9-451e-ab26-13ee2dd06b37")
+		)
+		(fp_line
+			(start -0.167621 -0.38)
+			(end 0.167621 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "6e4fa685-bd66-4292-8b59-627ca584b504")
+		)
 		(fp_rect
-			(start -0.6 0.3)
-			(end 0.6 -0.3)
+			(start -1.11 0.47)
+			(end 1.11 -0.47)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -9206,8 +9280,8 @@
 			(uuid "6a4f2363-e97b-409b-a251-66a91252e165")
 		)
 		(fp_rect
-			(start -0.2 0.1)
-			(end 0.2 -0.1)
+			(start -0.525 0.27)
+			(end 0.525 -0.27)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -9217,51 +9291,37 @@
 			(uuid "1d1b914f-42be-4344-81c0-bb2cc4337b45")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0.62 0)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "70752880-9f36-4adf-8b00-e6713d7b4072")
 			(effects
 				(font
-					(size 0.25 0.25)
+					(size 0.26 0.26)
 					(thickness 0.04)
 				)
 				(justify mirror)
 			)
 		)
-		(pad "" smd roundrect
-			(at -0.275 0 180)
-			(size 0.27 0.27)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "9d7e1aa7-bec0-4179-b59d-5cdcf6106f57")
-		)
-		(pad "" smd roundrect
-			(at 0.275 0 180)
-			(size 0.27 0.27)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "d49f9b65-8ede-49fa-8329-befe37c68f82")
-		)
 		(pad "1" smd roundrect
-			(at -0.25 0 180)
-			(size 0.4 0.3)
-			(layers "B.Cu" "B.Mask")
+			(at -0.5975 0 180)
+			(size 0.715 0.64)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(C7-Pad2)")
 			(pintype "passive")
 			(uuid "63305afc-74c2-4427-aa21-cfc5b5c17d6c")
 		)
 		(pad "2" smd roundrect
-			(at 0.25 0 180)
-			(size 0.4 0.3)
-			(layers "B.Cu" "B.Mask")
+			(at 0.5975 0 180)
+			(size 0.715 0.64)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(C4-Pad1)")
 			(pintype "passive")
 			(uuid "4c670482-7d3e-4e01-bd5c-b399f9aea510")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_01005_0402Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9273,14 +9333,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "ee02ad83-c372-470c-abb9-34bb1dceda0e")
 		(at 147.32 98.425 90)
-		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C7"
-			(at -2.54 1.27 270)
+			(at 0 1.16 90)
 			(layer "B.SilkS")
 			(uuid "baa6c043-1d69-4fef-93f6-3c124b03b1d2")
 			(effects
@@ -9291,8 +9351,8 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "40pF"
-			(at 0 -1.05 90)
+		(property "Value" "39pF"
+			(at 0 -1.16 90)
 			(layer "B.Fab")
 			(uuid "d3d9e3a8-685b-4f91-a213-6c7077060790")
 			(effects
@@ -9352,9 +9412,29 @@
 		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.115835 -0.36)
+			(end 0.115835 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "5f8a025c-eceb-43d9-ac9e-093535150421")
+		)
+		(fp_line
+			(start -0.115835 0.36)
+			(end 0.115835 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "81690ad6-173f-4b0a-bbc3-057db7773186")
+		)
 		(fp_rect
-			(start -0.88 0.35)
-			(end 0.88 -0.35)
+			(start -1.09 0.46)
+			(end 1.09 -0.46)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -9364,8 +9444,8 @@
 			(uuid "ecbc3cbc-1462-44f4-a3c1-1154d0ac3f62")
 		)
 		(fp_rect
-			(start -0.3 0.15)
-			(end 0.3 -0.15)
+			(start -0.5 0.25)
+			(end 0.5 -0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -9375,7 +9455,7 @@
 			(uuid "8301a667-eb5b-4c7e-bce9-97024272e2c7")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0.68 90)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(uuid "2f2c9a8f-1ad4-4625-95cf-9941555aa8e6")
 			(effects
@@ -9386,40 +9466,26 @@
 				(justify mirror)
 			)
 		)
-		(pad "" smd roundrect
-			(at -0.4325 0 90)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "6d158559-39d0-4bde-b492-e57a3ddb2f3b")
-		)
-		(pad "" smd roundrect
-			(at 0.4325 0 90)
-			(size 0.458 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "0ea5af64-12e2-4da8-a20a-f6124d58c4c7")
-		)
 		(pad "1" smd roundrect
-			(at -0.4075 0 90)
-			(size 0.635 0.4)
-			(layers "B.Cu" "B.Mask")
+			(at -0.5675 0 90)
+			(size 0.735 0.62)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1--IN{slash}A)")
 			(pintype "passive")
 			(uuid "8af12a6d-5667-470d-a638-24cdb61502d6")
 		)
 		(pad "2" smd roundrect
-			(at 0.4075 0 90)
-			(size 0.635 0.4)
-			(layers "B.Cu" "B.Mask")
+			(at 0.5675 0 90)
+			(size 0.735 0.62)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(C7-Pad2)")
 			(pintype "passive")
 			(uuid "9d5bbec5-3d4f-4c69-9043-922f2b8df2e2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
