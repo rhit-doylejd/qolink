@@ -1278,6 +1278,17 @@
 			(uuid "afce7fe6-f8ab-4a29-b756-772bde18dc10")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/jlc.3dshapes/RJ45-TH_HR851178A.wrl"
+			(offset
+				(xyz 0 -4.73 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
