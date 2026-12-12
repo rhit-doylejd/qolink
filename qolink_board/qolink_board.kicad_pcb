@@ -455,6 +455,310 @@
 			)
 		)
 	)
+	(footprint "Resistor_SMD:R_0201_0603Metric"
+		(layer "F.Cu")
+		(uuid "18eb5652-9aa5-4bee-9aa2-199c91b064c1")
+		(at 138.43 79.855 180)
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "resistor")
+		(property "Reference" "R24"
+			(at -0.635 -1.05 0)
+			(layer "F.SilkS")
+			(uuid "748db9c7-1d75-4e86-ac75-417129e5f0c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 0 1.05 0)
+			(layer "F.Fab")
+			(uuid "f98d0287-c3fb-44d2-bd3d-782938e948de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4db36e79-27dc-44b7-adc1-2447b5882b4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df6bf721-cb08-4e73-b62b-3b4876174930")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4db5ef76-9aff-4fb3-ab35-79112a43223a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/41d61dd1-c3eb-4769-b252-0b7388e18945")
+		(sheetname "/")
+		(sheetfile "qolink_board.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.7 -0.35)
+			(end 0.7 0.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "b147d044-0e4a-4c3d-b35a-48cadfa8e8d1")
+		)
+		(fp_rect
+			(start -0.3 -0.15)
+			(end 0.3 0.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "1c433c76-6840-4d06-87d6-3f8466ba80ad")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 -0.68 0)
+			(layer "F.Fab")
+			(uuid "60aa3a0b-e072-4f11-9765-dea16937cc20")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "" smd roundrect
+			(at -0.345 0 180)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "aa93267a-244a-4654-af5d-d89775ac93fc")
+		)
+		(pad "" smd roundrect
+			(at 0.345 0 180)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "573f1148-3f5e-48ee-b06f-cda04de60f81")
+		)
+		(pad "1" smd roundrect
+			(at -0.32 0 180)
+			(size 0.46 0.4)
+			(layers "F.Cu" "F.Mask")
+			(roundrect_rratio 0.25)
+			(net "Net-(C11-Pad1)")
+			(pintype "passive")
+			(uuid "a88d240a-d8f9-4f21-9bb0-2bdbd360bec0")
+		)
+		(pad "2" smd roundrect
+			(at 0.32 0 180)
+			(size 0.46 0.4)
+			(layers "F.Cu" "F.Mask")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "dc6ae018-fe80-4a94-9674-477a79b433bf")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Capacitor_SMD:C_0201_0603Metric"
+		(layer "F.Cu")
+		(uuid "1faa030e-524e-4bf0-ad3b-63a077e23d76")
+		(at 138.43 78.105 180)
+		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C11"
+			(at -0.315 1.27 0)
+			(layer "F.SilkS")
+			(uuid "9823240f-5c26-4bfb-8db3-64a158edf7f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1nF"
+			(at 0 1.05 0)
+			(layer "F.Fab")
+			(uuid "2602c224-a389-4a8f-b804-1fb412a15bee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be91c8d0-77d4-477e-a52a-68306af928f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4421630b-3469-4555-a17d-d18a406184db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "38dd0b34-c61c-4a27-b3c8-6e1bf610b507")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/6dd21ecf-3f47-4b8f-8d22-6819be32c0e1")
+		(sheetname "/")
+		(sheetfile "qolink_board.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.7 -0.35)
+			(end 0.7 0.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "d4da9d78-3b6d-41b8-a9aa-3c7308213a60")
+		)
+		(fp_rect
+			(start -0.3 -0.15)
+			(end 0.3 0.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "d97585d9-a0c7-45fa-95a3-cfbfefa65513")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 -0.68 0)
+			(layer "F.Fab")
+			(uuid "4579766c-8862-4f37-b049-fe6fd2662320")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "" smd roundrect
+			(at -0.345 0 180)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "a0719778-cd39-4d68-814a-7d0a64c1efdb")
+		)
+		(pad "" smd roundrect
+			(at 0.345 0 180)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "c86b38d7-174f-4752-b2c8-ab70a28a6289")
+		)
+		(pad "1" smd roundrect
+			(at -0.32 0 180)
+			(size 0.46 0.4)
+			(layers "F.Cu" "F.Mask")
+			(roundrect_rratio 0.25)
+			(net "Net-(C11-Pad1)")
+			(pintype "passive")
+			(uuid "d99aca8c-13b3-4593-8f62-c5a7f79949bf")
+		)
+		(pad "2" smd roundrect
+			(at 0.32 0 180)
+			(size 0.46 0.4)
+			(layers "F.Cu" "F.Mask")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "c983865c-9ce8-458b-b363-8bebdc18ef9d")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "1feaba7a-963f-4a23-a019-3f26daa64636")
@@ -957,7 +1261,7 @@
 			(drill 1.63002)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "GND")
+			(net "Net-(C11-Pad1)")
 			(pinfunction "15_15")
 			(pintype "unspecified")
 			(uuid "f5560163-793a-40a1-9077-a8afbfd24e34")
@@ -968,7 +1272,7 @@
 			(drill 1.63002)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "GND")
+			(net "Net-(C11-Pad1)")
 			(pinfunction "16_16")
 			(pintype "unspecified")
 			(uuid "afce7fe6-f8ab-4a29-b756-772bde18dc10")
@@ -9882,6 +10186,14 @@
 		(uuid "1f26c9d6-ca7b-4e5c-a888-497a4e58e0dd")
 	)
 	(segment
+		(start 138.11 78.105)
+		(end 138.11 79.855)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "1f6a7bb5-66cc-4c5a-9815-995a8cd56405")
+	)
+	(segment
 		(start 154.94 125.73)
 		(end 153.67 124.46)
 		(width 0.2)
@@ -9984,14 +10296,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "a2e94960-b757-4c6f-9eab-d602a85d8778")
-	)
-	(segment
-		(start 157.74 74.17)
-		(end 157.74 74.555)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "c1d1611b-ada4-45dd-a8d2-c5ff2191b071")
 	)
 	(segment
 		(start 144.985075 78.96)
@@ -12315,6 +12619,46 @@
 		(layer "B.Cu")
 		(net "Net-(C8-Pad2)")
 		(uuid "b65f479a-8db5-4cd4-a71f-37540b2e4175")
+	)
+	(segment
+		(start 141.98 74.17)
+		(end 138.75 77.4)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(C11-Pad1)")
+		(uuid "1e663eb6-d99f-493b-9031-608759da9efa")
+	)
+	(segment
+		(start 138.75 77.4)
+		(end 138.75 78.105)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(C11-Pad1)")
+		(uuid "6ac5b3ba-dabe-4504-916a-a5de4d79a442")
+	)
+	(segment
+		(start 157.74 74.17)
+		(end 157.74 74.555)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(C11-Pad1)")
+		(uuid "c1d1611b-ada4-45dd-a8d2-c5ff2191b071")
+	)
+	(segment
+		(start 157.74 74.17)
+		(end 141.98 74.17)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(C11-Pad1)")
+		(uuid "eb8b69f9-f296-4058-a6f5-26ff355e1957")
+	)
+	(segment
+		(start 138.75 78.105)
+		(end 138.75 79.855)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(C11-Pad1)")
+		(uuid "fff2bbe8-258d-41da-beb4-07c13eb9dbc9")
 	)
 	(zone
 		(net "GND")
