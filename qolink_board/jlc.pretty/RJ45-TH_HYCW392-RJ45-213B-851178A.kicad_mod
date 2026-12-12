@@ -34,4 +34,9 @@
 	(pad 1 thru_hole rect (at -5.72 -6.73 0.00) (size 1.500 1.500) (layers *.Cu *.Mask)(drill 0.900024))
 	(pad "" thru_hole circle (at -5.72 2.16) (size 3.20 3.20) (drill 3.20) (layers *.Cu *.Mask))
 	(pad "" thru_hole circle (at 5.72 2.16) (size 3.20 3.20) (drill 3.20) (layers *.Cu *.Mask))
+	(model "jlc.3dshapes/RJ45-TH_HR851178A.wrl"
+		(offset (xyz 0.000 -4.730 0.000))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
