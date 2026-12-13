@@ -4489,7 +4489,7 @@
 		)
 		(uuid "2b169d5f-58af-4a7c-a5f1-5d08e73862ff")
 	)
-	(label "T2+"
+	(label "T2-"
 		(at 151.13 101.6 0)
 		(effects
 			(font
@@ -4539,7 +4539,7 @@
 		)
 		(uuid "3703b216-c6d0-4105-8e0f-13b97d341a39")
 	)
-	(label "T2-"
+	(label "T2+"
 		(at 130.81 101.6 180)
 		(effects
 			(font
@@ -4569,7 +4569,7 @@
 		)
 		(uuid "48730b03-f9dd-48e2-8014-702b90ad16f4")
 	)
-	(label "T1-"
+	(label "T1+"
 		(at 130.81 86.36 180)
 		(effects
 			(font
@@ -4599,7 +4599,7 @@
 		)
 		(uuid "50b2bfa6-af92-47d4-817c-f2814302d8df")
 	)
-	(label "T1+"
+	(label "T1-"
 		(at 151.13 86.36 0)
 		(effects
 			(font
