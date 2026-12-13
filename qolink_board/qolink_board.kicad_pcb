@@ -3610,7 +3610,7 @@
 				)
 			)
 		)
-		(property "Value" "15pF"
+		(property "Value" "40pF"
 			(at 0 1.05 0)
 			(layer "F.Fab")
 			(uuid "f5afe1bb-70bf-4d41-9229-3e2b9574bff3")
@@ -4224,7 +4224,7 @@
 				)
 			)
 		)
-		(property "Value" "15pF"
+		(property "Value" "40pF"
 			(at 0 1.05 0)
 			(layer "F.Fab")
 			(uuid "7915ca37-667e-4e7a-8ad0-3819e3f49043")
@@ -7489,7 +7489,7 @@
 				)
 			)
 		)
-		(property "Value" "15pF"
+		(property "Value" "40pF"
 			(at 0 1.05 0)
 			(layer "F.Fab")
 			(uuid "78f0fd7a-f4ec-4f95-bcb3-77f9d352a194")
@@ -8558,7 +8558,7 @@
 				)
 			)
 		)
-		(property "Value" "15pF"
+		(property "Value" "40pF"
 			(at 0 1.05 0)
 			(layer "F.Fab")
 			(uuid "2e21c307-82dd-479b-b37a-d967fa40fda2")
