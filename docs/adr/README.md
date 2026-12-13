@@ -13,3 +13,4 @@ ADRs (Architectural Design Records) document design decisions at each stage of d
 | 0007 | Link State Machine in the SPARK Driver |
 | 0008 | Driver Register Interface |
 | 0009 | Single-Board Loopback Bring-Up |
+| 0010 | Driver API and Policies |

@@ -65,9 +65,9 @@ begin
       -- CPU: rv32im --
       RISCV_ISA_C      => false,
       RISCV_ISA_M      => true,
-      -- Instruction memory: 16 KB at 0x00000000 --
+      -- Instruction memory: 32 KB at 0x00000000 (= IMEM in neorv32.ld) --
       IMEM_EN          => true,
-      IMEM_SIZE        => 16*1024,
+      IMEM_SIZE        => 32*1024,
       -- Data memory: 8 KB at 0x80000000 --
       DMEM_EN          => true,
       DMEM_SIZE        => 8*1024,
@@ -75,7 +75,9 @@ begin
       XBUS_EN          => true,
       XBUS_TIMEOUT     => 2048,
       -- UART0 for text output --
-      IO_UART0_EN      => true
+      IO_UART0_EN      => true,
+      -- CLINT: MTIME is the driver's clock (src/neorv32/neorv32-mtime.ads) --
+      IO_CLINT_EN      => true
     )
     port map (
       -- Global control --

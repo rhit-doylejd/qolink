@@ -10,9 +10,13 @@
 --
 --  Credits are owned by the gateware (ADR-0006), so they are not here.
 
+with Interfaces;
+
 package QOLink.Protocol
   with SPARK_Mode
 is
+
+   use type Interfaces.Unsigned_64;
 
    ---------------------------------------------------------------------------
    --  Traffic classes (ADR-0005). Control (11) is used only by the gateware.
@@ -103,7 +107,9 @@ is
        and then (if State = Down then Check_Send'Result = Link_Down)
        and then
          (if State = Waiting_For_Partner then Check_Send'Result = Not_Ready)
-       and then (if State = Fault then Check_Send'Result = Link_Fault);
+       and then (if State = Fault then Check_Send'Result = Link_Fault)
+       and then
+         (if State = Up and TX_FIFO_Full then Check_Send'Result = No_Room);
 
    ---------------------------------------------------------------------------
    --  Per-class sequence checking (ADR-0005: 6 bits, counted per class)
@@ -112,27 +118,83 @@ is
 
    subtype Missed_Count is Natural range 0 .. Sequence_Number'Modulus - 1;
 
+   --  Frames in flight per class can never exceed the receive slots
+   --  (ADR-0006), so a gap this large cannot be explained by loss alone.
+   Credit_Window : constant := 16;
+
    --  Next sequence number expected for each class. Starts at 0 after reset,
-   --  matching the framer.
+   --  matching the framer (the framer's counters also reset on link reset).
    type Sequence_Tracker is array (Data_Class) of Sequence_Number;
 
-   Initial_Tracker : constant Sequence_Tracker := (others => 0);
+   Initial_Tracker : constant Sequence_Tracker := [others => 0];
 
    --  Record a received frame's sequence number. Missed is how many frames
    --  of that class were skipped since the last one (0 = none lost).
-   --  The credit window (16, ADR-0006) is smaller than the sequence space
-   --  (64), so a gap of 16 or more indicates an error, not just loss.
+   --  Sequence_Error is set when the gap is at least Credit_Window: more
+   --  frames than could ever be in flight, so the sequence itself is wrong
+   --  (ADR-0010). The frame is still accepted and the tracker resyncs.
    procedure Check_Sequence
-     (Tracker  : in out Sequence_Tracker;
-      Class    : Data_Class;
-      Received : Sequence_Number;
-      Missed   : out Missed_Count)
+     (Tracker        : in out Sequence_Tracker;
+      Class          : Data_Class;
+      Received       : Sequence_Number;
+      Missed         : out Missed_Count;
+      Sequence_Error : out Boolean)
    with
      Post =>
        Missed = Natural (Received - Tracker'Old (Class))
+       and then Sequence_Error = (Missed >= Credit_Window)
        and then Tracker (Class) = Received + 1
        and then
          (for all C in Data_Class =>
             (if C /= Class then Tracker (C) = Tracker'Old (C)));
+
+   ---------------------------------------------------------------------------
+   --  Error threshold (ADR-0010)
+   --
+   --  ERROR_COUNTS holds two free-running 16-bit counters. The link faults
+   --  when they grow by Error_Limit or more within one window. The
+   --  window restarts every Error_Window_Ticks, measured on the CPU timer.
+   ---------------------------------------------------------------------------
+   type Error_Count is mod 2 ** 16;
+
+   subtype Time_Ticks is Interfaces.Unsigned_64;   --  CPU clock cycles
+
+   Error_Limit        : constant := 8;
+   Error_Window_Ticks : constant := 10_000_000;     --  100 ms at 100 MHz
+
+   type Error_Window is record
+      Start        : Time_Ticks  := 0;
+      Base_CRC     : Error_Count := 0;
+      Base_Aborted : Error_Count := 0;
+   end record;
+
+   --  Errors counted since the window started. Modular subtraction keeps
+   --  this correct when a 16-bit hardware counter wraps.
+   function Errors_In_Window
+     (W : Error_Window; CRC, Aborted : Error_Count) return Natural
+   is (Natural (CRC - W.Base_CRC) + Natural (Aborted - W.Base_Aborted));
+
+   --  Start a fresh window at the current counter values.
+   procedure Start_Window
+     (W : out Error_Window; Now : Time_Ticks; CRC, Aborted : Error_Count)
+   with
+     Post => W = (Start => Now, Base_CRC => CRC, Base_Aborted => Aborted);
+
+   --  Check the counters against the window, then restart the window if it
+   --  has run its full length.
+   procedure Check_Errors
+     (W        : in out Error_Window;
+      Now      : Time_Ticks;
+      CRC      : Error_Count;
+      Aborted  : Error_Count;
+      Exceeded : out Boolean)
+   with
+     Post =>
+       Exceeded =
+         (Errors_In_Window (W'Old, CRC, Aborted) >= Error_Limit)
+       and then
+         (if Now - W'Old.Start >= Error_Window_Ticks
+          then W = (Start => Now, Base_CRC => CRC, Base_Aborted => Aborted)
+          else W = W'Old);
 
 end QOLink.Protocol;

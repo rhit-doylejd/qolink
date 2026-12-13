@@ -31,7 +31,10 @@ project Qolink is
          "-Wl,-Map=" & Project'Project_Dir & "obj/" & App & ".map");
    end Linker;
 
-   --  SPARK proof settings. Run with:  alr exec -- gnatprove -P qolink.gpr
+   --  SPARK proof settings. Run with:  alr exec -- make prove
+   --  (= gnatprove -P qolink.gpr -U). -U proves every unit in the project;
+   --  without it only the units the selected APP uses are re-analysed, and
+   --  the summary silently mixes in stale results for the rest.
    --  Only units marked SPARK_Mode are analysed; everything else is skipped.
    package Prove is
       for Proof_Switches ("Ada") use

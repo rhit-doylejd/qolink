@@ -7,8 +7,8 @@ with Last_Chance;
 pragma Unreferenced (Last_Chance);
 with NEORV32.UART0;
 
-with QOLink.Registers;
-use QOLink.Registers;
+with QOLink.Bringup_Registers;
+use QOLink.Bringup_Registers;
 
 --  Tests the TX FIFO -> loopback -> RX FIFO path through the QOLink
 --  registers. Same sequence as Tests 4-8 in qolink_regs_tb.v, except the

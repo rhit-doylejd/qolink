@@ -3,7 +3,7 @@ ENTRY(_start)
 
 MEMORY
 {
-  IMEM (rx)  : ORIGIN = 0x00000000, LENGTH = 16K
+  IMEM (rx)  : ORIGIN = 0x00000000, LENGTH = 32K   /* = IMEM_SIZE in qolink_cpu.vhd */
   DMEM (rwx) : ORIGIN = 0x80000000, LENGTH = 8K
 }
 

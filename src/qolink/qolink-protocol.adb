@@ -116,14 +116,45 @@ is
    --------------------
 
    procedure Check_Sequence
-     (Tracker  : in out Sequence_Tracker;
-      Class    : Data_Class;
-      Received : Sequence_Number;
-      Missed   : out Missed_Count) is
+     (Tracker        : in out Sequence_Tracker;
+      Class          : Data_Class;
+      Received       : Sequence_Number;
+      Missed         : out Missed_Count;
+      Sequence_Error : out Boolean) is
    begin
       --  Modular subtraction wraps correctly at 63 -> 0.
       Missed := Natural (Received - Tracker (Class));
+      Sequence_Error := Missed >= Credit_Window;
       Tracker (Class) := Received + 1;
    end Check_Sequence;
+
+   ------------------
+   -- Start_Window --
+   ------------------
+
+   procedure Start_Window
+     (W : out Error_Window; Now : Time_Ticks; CRC, Aborted : Error_Count) is
+   begin
+      W := (Start => Now, Base_CRC => CRC, Base_Aborted => Aborted);
+   end Start_Window;
+
+   ------------------
+   -- Check_Errors --
+   ------------------
+
+   procedure Check_Errors
+     (W        : in out Error_Window;
+      Now      : Time_Ticks;
+      CRC      : Error_Count;
+      Aborted  : Error_Count;
+      Exceeded : out Boolean) is
+   begin
+      Exceeded := Errors_In_Window (W, CRC, Aborted) >= Error_Limit;
+
+      --  Unsigned subtraction: correct even if the 64-bit timer wraps.
+      if Now - W.Start >= Error_Window_Ticks then
+         Start_Window (W, Now, CRC, Aborted);
+      end if;
+   end Check_Errors;
 
 end QOLink.Protocol;

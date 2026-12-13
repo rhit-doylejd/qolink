@@ -4,6 +4,7 @@
 #   make, make hw   hardware image   (Simulation_Build = False)
 #   make sim        simulation image (Simulation_Build = True)
 #   make clean
+#   make prove      prove the SPARK units (all of them, whatever APP is)
 #
 #   APP selects the program in apps/ (default scratch_test, see qolink.gpr):
 #   make hw APP=loopback_test
@@ -26,7 +27,7 @@ VHD       := build/neorv32_imem_image.vhd
 EXE       := $(if $(filter Windows_NT,$(OS)),.exe)
 IMAGE_GEN := $(NEORV32)/sw/image_gen/image_gen$(EXE)
 
-.PHONY: hw sim clean FORCE
+.PHONY: hw sim clean prove FORCE
 .DEFAULT_GOAL := hw
 
 # The target name is passed to Ada as TARGET (qolink.gpr, default hw)
@@ -51,5 +52,9 @@ $(IMAGE_GEN): $(NEORV32)/sw/image_gen/image_gen.c
 
 clean:
 	rm -f $(BIN) $(VHD)
+
+# -U: every unit, not just those the current APP uses (see qolink.gpr)
+prove:
+	gnatprove -P qolink.gpr -U
 
 FORCE:
