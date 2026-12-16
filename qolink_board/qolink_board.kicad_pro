@@ -213,7 +213,9 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.15,
+        0.2
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -230,7 +232,7 @@
           "max_amplitude": 1.0,
           "min_amplitude": 0.1,
           "single_sided": false,
-          "spacing": 0.35
+          "spacing": 0.2
         },
         "single_track_defaults": {
           "corner_radius_percentage": 80,
