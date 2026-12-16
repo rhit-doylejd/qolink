@@ -10,7 +10,7 @@
 	(title_block
 		(title "P-MOD differential RJ45 I/O")
 		(date "2026-12-12")
-		(rev "0.2.0")
+		(rev "${REV}")
 		(comment 1 "Few traces are length balanced, Bent pins from pmod not taken into account")
 	)
 	(layers
@@ -157,6 +157,7 @@
 			(outputdirectory "")
 		)
 	)
+	(property "REV" "0.4.0")
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "18eb5652-9aa5-4bee-9aa2-199c91b064c1")
