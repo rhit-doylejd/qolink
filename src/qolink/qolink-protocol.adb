@@ -14,7 +14,7 @@ is
          return Error_Threshold;
       elsif Status.Credit_Timeout then
          return Credit_Timeout;
-      elsif Status.Partner_Seen and Status.D_Wire_Valid then
+      elsif Status.Partner_Seen and Status.Line_Delay_Valid then
          return Partner_Ready;
       else
          return Signal_Detected;
@@ -124,7 +124,7 @@ is
    begin
       --  Modular subtraction wraps correctly at 63 -> 0.
       Missed := Natural (Received - Tracker (Class));
-      Sequence_Error := Missed >= Credit_Window;
+      Sequence_Error := Missed >= Receive_Slots (Class);
       Tracker (Class) := Received + 1;
    end Check_Sequence;
 

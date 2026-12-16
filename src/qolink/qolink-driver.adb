@@ -167,7 +167,7 @@ is
         (Current,
          (Signal_Detected => Link.Signal_Detected,
           Partner_Seen    => Link.Partner_Seen,
-          D_Wire_Valid    => Link.D_Wire_Valid,
+          Line_Delay_Valid => Link.Line_Delay_Valid,
           Credit_Timeout  => Link.Credit_Timeout,
           Error_Threshold => Too_Many_Errors));
    end Poll;
@@ -333,7 +333,7 @@ is
    procedure Get_Stats (Stats : out Driver_Stats) is
       Raw_TX     : constant Unsigned_32 := Unsigned_32 (Regs.TX_Status);
       Raw_Errors : constant Unsigned_32 := Unsigned_32 (Regs.Error_Counts);
-      Raw_D_Wire : constant Unsigned_32 := Unsigned_32 (Regs.D_Wire);
+      Raw_Delay  : constant Unsigned_32 := Unsigned_32 (Regs.Line_Delay);
 
       TX     : constant TX_Status_Fields    := To_Fields (Raw_TX);
       Errors : constant Error_Counts_Fields := To_Fields (Raw_Errors);
@@ -344,7 +344,7 @@ is
       end loop;
       Stats.CRC_Errors     := Errors.CRC_Errors;
       Stats.Aborted_Frames := Errors.Aborted_Frames;
-      Stats.D_Wire         := Raw_D_Wire;
+      Stats.Line_Delay     := Raw_Delay;
    end Get_Stats;
 
 end QOLink.Driver;

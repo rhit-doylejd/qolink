@@ -7,7 +7,7 @@
 --    round trip   MTIME at echo arrival - MTIME at send, on board A. This
 --                 includes both boards' software, not just the link.
 --    A -> B       RX_LATENCY that board B measured for the ping (it returns
---                 the value in the echo).
+--                 the value in the echo), 80 ns link ticks.
 --    B -> A       RX_LATENCY that board A measured for the echo.
 --
 --  A -> B plus B -> A should be a little below the round trip; the gap is
@@ -20,9 +20,9 @@
 
 package Round_Trip is
 
+   --  Waits per round (reply) and for TX room come from
+   --  Test_Console.Class_Timeout_Ms (spec v1 latencies, doubled).
    Rounds_Per_Class : constant := 1_000;
-   Reply_Timeout_Ms : constant := 20;   --  per round; a frame takes ~26 us
-   Send_Timeout_Ms  : constant := 20;   --  retrying No_Room
    Report_Every_Ms  : constant := 5_000;
 
    --  Ping every class, print the results, then PASS or FAIL.

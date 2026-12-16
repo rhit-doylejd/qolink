@@ -1,5 +1,5 @@
 --  QOLink.Registers: the driver register map (ADR-0008, plus 0x6C from
---  ADR-0010). Must match hw/rtl/qolink_regs.v.
+--  ADR-0010, updated for spec v1). Must match hw/rtl/qolink_regs.v.
 --
 --  How registers are accessed:
 --
@@ -26,6 +26,7 @@ is
 
    Base_Address : constant := 16#F000_0000#;
 
+   type UInt2  is mod 2 ** 2  with Size => 2;
    type UInt3  is mod 2 ** 3  with Size => 3;
    type UInt5  is mod 2 ** 5  with Size => 5;
    type UInt6  is mod 2 ** 6  with Size => 6;
@@ -76,7 +77,7 @@ is
    type Link_Status_Fields is record
       Signal_Detected : Boolean := False;  --  [0]
       Partner_Seen    : Boolean := False;  --  [1]
-      D_Wire_Valid    : Boolean := False;  --  [2]
+      Line_Delay_Valid : Boolean := False; --  [2]
       Credit_Timeout  : Boolean := False;  --  [3]
       Reserved        : UInt28  := 0;
    end record
@@ -85,7 +86,7 @@ is
    for Link_Status_Fields use record
       Signal_Detected at 0 range 0 .. 0;
       Partner_Seen    at 0 range 1 .. 1;
-      D_Wire_Valid    at 0 range 2 .. 2;
+      Line_Delay_Valid at 0 range 2 .. 2;
       Credit_Timeout  at 0 range 3 .. 3;
       Reserved        at 0 range 4 .. 31;
    end record;
@@ -94,12 +95,12 @@ is
    --  0x0C TX_STATUS (R): credits and TX FIFO full, per class
    ---------------------------------------------------------------------------
    type TX_Status_Fields is record
-      Credits_Low    : Credit_Count := 0;      --  [4:0]
-      Reserved_0     : UInt3        := 0;
-      Credits_Medium : Credit_Count := 0;      --  [12:8]
-      Reserved_1     : UInt3        := 0;
-      Credits_High   : Credit_Count := 0;      --  [20:16]
-      Reserved_2     : UInt3        := 0;
+      Credits_Low    : Credit_Count := 0;      --  [5:0]
+      Reserved_0     : UInt2        := 0;
+      Credits_Medium : Credit_Count := 0;      --  [13:8]
+      Reserved_1     : UInt2        := 0;
+      Credits_High   : Credit_Count := 0;      --  [21:16]
+      Reserved_2     : UInt2        := 0;
       Full_Low       : Boolean      := False;  --  [24]
       Full_Medium    : Boolean      := False;  --  [25]
       Full_High      : Boolean      := False;  --  [26]
@@ -108,12 +109,12 @@ is
      with Size => 32, Bit_Order => System.Low_Order_First;
 
    for TX_Status_Fields use record
-      Credits_Low    at 0 range 0 .. 4;
-      Reserved_0     at 0 range 5 .. 7;
-      Credits_Medium at 0 range 8 .. 12;
-      Reserved_1     at 0 range 13 .. 15;
-      Credits_High   at 0 range 16 .. 20;
-      Reserved_2     at 0 range 21 .. 23;
+      Credits_Low    at 0 range 0 .. 5;
+      Reserved_0     at 0 range 6 .. 7;
+      Credits_Medium at 0 range 8 .. 13;
+      Reserved_1     at 0 range 14 .. 15;
+      Credits_High   at 0 range 16 .. 21;
+      Reserved_2     at 0 range 22 .. 23;
       Full_Low       at 0 range 24 .. 24;
       Full_Medium    at 0 range 25 .. 25;
       Full_High      at 0 range 26 .. 26;
@@ -222,10 +223,10 @@ is
       RX_Pop            : Register_Word;      --  0x38 W
       RX_Payload        : Payload_Registers;  --  0x3C .. 0x58 R
       RX_Meta           : Register_Word;      --  0x5C R
-      RX_Latency        : Register_Word;      --  0x60 R, 10 ns ticks
+      RX_Latency        : Register_Word;      --  0x60 R, 80 ns ticks
       Error_Counts      : Register_Word;      --  0x64 R
-      D_Wire            : Register_Word;      --  0x68 R, 10 ns ticks
-      RX_Direct_Latency : Register_Word;      --  0x6C R, T4 - T1 (ADR-0010)
+      Line_Delay        : Register_Word;      --  0x68 R, 80 ns ticks
+      RX_Direct_Latency : Register_Word;      --  0x6C R, TS_D - TS_A (ADR-0010)
    end record
      with Volatile;
 
@@ -242,7 +243,7 @@ is
       RX_Meta           at 16#5C# range 0 .. 31;
       RX_Latency        at 16#60# range 0 .. 31;
       Error_Counts      at 16#64# range 0 .. 31;
-      D_Wire            at 16#68# range 0 .. 31;
+      Line_Delay        at 16#68# range 0 .. 31;
       RX_Direct_Latency at 16#6C# range 0 .. 31;
    end record;
 

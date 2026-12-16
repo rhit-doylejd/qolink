@@ -19,14 +19,14 @@ is
    begin
       for K in Byte_Index range 0 .. 3 loop
          P (At_Byte + K) :=
-           Unsigned_8 (Shift_Right (V, 8 * Natural (K)) and 16#FF#);
+           Unsigned_8 (Shift_Right (V, 8 * (3 - Natural (K))) and 16#FF#);
       end loop;
    end Set_U32;
 
    function Get_U32 (P : Payload; At_Byte : U32_Start) return Unsigned_32 is
       V : Unsigned_32 := 0;
    begin
-      for K in reverse Byte_Index range 0 .. 3 loop
+      for K in Byte_Index range 0 .. 3 loop
          V := Shift_Left (V, 8) or Unsigned_32 (P (At_Byte + K));
       end loop;
       return V;
@@ -37,14 +37,14 @@ is
    begin
       for K in Byte_Index range 0 .. 7 loop
          P (At_Byte + K) :=
-           Unsigned_8 (Shift_Right (V, 8 * Natural (K)) and 16#FF#);
+           Unsigned_8 (Shift_Right (V, 8 * (7 - Natural (K))) and 16#FF#);
       end loop;
    end Set_U64;
 
    function Get_U64 (P : Payload; At_Byte : U64_Start) return Unsigned_64 is
       V : Unsigned_64 := 0;
    begin
-      for K in reverse Byte_Index range 0 .. 7 loop
+      for K in Byte_Index range 0 .. 7 loop
          V := Shift_Left (V, 8) or Unsigned_64 (P (At_Byte + K));
       end loop;
       return V;

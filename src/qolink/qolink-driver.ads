@@ -119,7 +119,7 @@ is
        Link_Up = (State = Up)
        and then Loopback_Enabled = Loopback_Enabled'Old;
 
-   --  Driver counters plus live credit, error and D_wire values.
+   --  Driver counters plus live credit, error and line-delay values.
    procedure Get_Stats (Stats : out Driver_Stats);
 
 end QOLink.Driver;

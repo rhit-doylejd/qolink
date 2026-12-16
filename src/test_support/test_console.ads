@@ -25,8 +25,20 @@ package Test_Console is
    procedure Put_Dec (Value : Unsigned_32);
    procedure Put_Dec (Value : Unsigned_64);
 
-   --  Ticks of the 100 MHz clock, printed as microseconds: "26.24 us".
+   --  Two hex digits, e.g. "0F".
+   procedure Put_Hex (Value : Unsigned_8);
+
+   --  Ticks of the 100 MHz CPU clock (MTIME), printed as microseconds:
+   --  "161.00 us".
    procedure Put_Us (Ticks : Unsigned_64);
+
+   --  80 ns link ticks (RX_LATENCY, LINE_DELAY), printed as microseconds.
+   procedure Put_Link_Time (Link_Ticks : Unsigned_64);
+
+   --  Spec v1 maximum latency per class, doubled and rounded up: how long
+   --  to wait for a frame or a reply before calling it lost.
+   Class_Timeout_Ms : constant array (Data_Class) of Natural :=
+     [Low => 350, Medium => 50, High => 10];
 
    --  "  What Value"
    procedure Put_Value (What : String; Value : Unsigned_32);

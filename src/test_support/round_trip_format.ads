@@ -3,7 +3,7 @@
 --  The pinging board sends a Ping; the echoing board answers with an Echo
 --  on the same class, carrying the ping back unchanged except for the
 --  magic byte and two fields it fills in. All multi-byte fields are
---  little-endian.
+--  big-endian, like the rest of QOLink (spec v1).
 --
 --    Byte    Field          Ping                    Echo
 --    0       magic          'P'                     'E'

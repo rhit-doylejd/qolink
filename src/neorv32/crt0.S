@@ -26,8 +26,13 @@ _start:
     addi t1, t1, 4
     j 1b
 
+    /* Zero .bss and the stack. Zeroing the stack too makes every run start
+       from the same memory; in simulation, uninitialised DMEM reads as X,
+       and code that loads a whole word around a byte field it wrote (as GNAT
+       does for small records) would otherwise see X. Nothing uses the stack
+       before main. */
 2:  la t0, __bss_start
-    la t1, __bss_end
+    la t1, __stack_top
 3:  bgeu t0, t1, 4f
     sw zero, 0(t0)
     addi t0, t0, 4

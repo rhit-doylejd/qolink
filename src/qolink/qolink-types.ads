@@ -1,9 +1,10 @@
 --  QOLink.Types: data the driver hands to and receives from its users.
 --
 --  Pure logic, no hardware access, fully proved by GNATprove. The payload
---  packing contracts pin down the byte order chosen in ADR-0010: byte 0 of
---  a payload is bits [7:0] of payload word 0, and word 0 is the first
---  word written to TX_PAYLOAD (ADR-0008).
+--  packing contracts pin down the byte order chosen in ADR-0010: big-endian,
+--  matching spec v1's "most-significant bit first". Byte 0 of a payload is
+--  bits [31:24] of payload word 0, and word 0 is the first word written to
+--  TX_PAYLOAD (ADR-0008).
 
 with Interfaces; use Interfaces;
 with QOLink.Protocol; use QOLink.Protocol;
@@ -30,20 +31,20 @@ is
    function Lane_Of (I : Byte_Index) return Byte_Lane is
      (Natural (I mod 4));
 
-   --  One byte lane of a word; lane 0 is bits [7:0] (little-endian).
+   --  One byte lane of a word; lane 0 is bits [31:24] (big-endian).
    function Lane (W : Unsigned_32; L : Byte_Lane) return Unsigned_8 is
      (case L is
-         when 0 => Unsigned_8 (W and 16#FF#),
-         when 1 => Unsigned_8 (Shift_Right (W, 8) and 16#FF#),
-         when 2 => Unsigned_8 (Shift_Right (W, 16) and 16#FF#),
-         when 3 => Unsigned_8 (Shift_Right (W, 24) and 16#FF#));
+         when 0 => Unsigned_8 (Shift_Right (W, 24) and 16#FF#),
+         when 1 => Unsigned_8 (Shift_Right (W, 16) and 16#FF#),
+         when 2 => Unsigned_8 (Shift_Right (W, 8) and 16#FF#),
+         when 3 => Unsigned_8 (W and 16#FF#));
 
-   --  Pack four bytes into a word, B0 in the lowest lane.
+   --  Pack four bytes into a word, B0 in the most significant lane.
    function Pack (B0, B1, B2, B3 : Unsigned_8) return Unsigned_32 is
-     (Unsigned_32 (B0)
-      or Shift_Left (Unsigned_32 (B1), 8)
-      or Shift_Left (Unsigned_32 (B2), 16)
-      or Shift_Left (Unsigned_32 (B3), 24));
+     (Shift_Left (Unsigned_32 (B0), 24)
+      or Shift_Left (Unsigned_32 (B1), 16)
+      or Shift_Left (Unsigned_32 (B2), 8)
+      or Unsigned_32 (B3));
 
    --  Payload -> words for TX_PAYLOAD. Every byte lands in its lane.
    function To_Words (P : Payload) return Payload_Words
@@ -98,13 +99,18 @@ is
       Empty,            --  nothing waiting for that class
       Hardware_Error);  --  RX_META disagreed with the class popped
 
-   --  Latency values are in 10 ns ticks (100 MHz), as in ADR-0005.
+   --  Link timestamps (RX_LATENCY, LINE_DELAY, RX_DIRECT_LATENCY) count
+   --  80 ns ticks (spec v1, "Latency Measurement"). The CPU clock (MTIME)
+   --  counts 10 ns ticks; one link tick is Link_Tick_CPU_Ticks of those.
+   Link_Tick_Ns        : constant := 80;
+   Link_Tick_CPU_Ticks : constant := 8;
+
    type RX_Frame is record
       Class          : Data_Class      := Low;
       Sequence       : Sequence_Number := 0;
       Data           : Payload         := Zero_Payload;
-      Latency        : Unsigned_32     := 0;  --  TX Delay + D_wire + (T4 - T3)
-      Direct_Latency : Unsigned_32     := 0;  --  T4 - T1, loopback only (ADR-0009)
+      Latency        : Unsigned_32     := 0;  --  TX + line + RX delay, link ticks
+      Direct_Latency : Unsigned_32     := 0;  --  TS_D - TS_A, loopback only
       Missed         : Missed_Count    := 0;  --  frames of this class skipped
       Sequence_Error : Boolean         := False;
    end record;
@@ -112,14 +118,14 @@ is
    ---------------------------------------------------------------------------
    --  Statistics
    ---------------------------------------------------------------------------
-   type Credit_Count is mod 2 ** 5;   --  0 .. 16 used (16 receive slots)
+   type Credit_Count is mod 2 ** 6;   --  0 .. 32 used (High has 32 slots)
 
    type Class_Counters is array (Data_Class) of Unsigned_32;
    type Class_Sums     is array (Data_Class) of Unsigned_64;
    type Class_Credits  is array (Data_Class) of Credit_Count;
 
    --  Counters wrap at 2**32, which takes far longer than any test run.
-   --  Latency figures are RX_LATENCY values (10 ns ticks) of the frames
+   --  Latency figures are RX_LATENCY values (80 ns link ticks) of the frames
    --  received; average = Latency_Sum / Received. Latency_Min stays at
    --  Unsigned_32'Last until the first frame of the class arrives.
    type Driver_Stats is record
@@ -136,7 +142,7 @@ is
       Credits         : Class_Credits  := [others => 0];
       CRC_Errors      : Error_Count    := 0;
       Aborted_Frames  : Error_Count    := 0;
-      D_Wire          : Unsigned_32    := 0;   --  10 ns ticks
+      Line_Delay      : Unsigned_32    := 0;   --  80 ns link ticks
    end record;
 
 end QOLink.Types;

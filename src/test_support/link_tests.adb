@@ -31,7 +31,8 @@ package body Link_Tests is
       Check_Send ("send", Result, OK);
    end Send_Frame;
 
-   --  Frames take about 26 us each on the line; wait up to 10 ms.
+   --  A frame takes about 161 us on the line (spec v1, 2 Mbit/s), but may
+   --  wait for its slot: allow the class's timeout.
    procedure Receive_Wait
      (Class : Data_Class; Frame : out RX_Frame; Result : out Receive_Result)
    is
@@ -39,7 +40,8 @@ package body Link_Tests is
    begin
       loop
          Driver.Receive (Class, Frame, Result);
-         exit when Result /= Empty or else Elapsed_Ms (Start) >= 10;
+         exit when Result /= Empty
+           or else Elapsed_Ms (Start) >= Unsigned_64 (Class_Timeout_Ms (Class));
       end loop;
    end Receive_Wait;
 
@@ -128,9 +130,9 @@ package body Link_Tests is
             Put ("  ");
             Put (C);
             Put (": latency ");
-            Put_Us (Unsigned_64 (Frame.Latency));
-            Put (", direct (T4 - T1) ");
-            Put_Us (Unsigned_64 (Frame.Direct_Latency));
+            Put_Link_Time (Unsigned_64 (Frame.Latency));
+            Put (", direct (TS_D - TS_A) ");
+            Put_Link_Time (Unsigned_64 (Frame.Direct_Latency));
             Put_Line ("");
          end if;
 
@@ -153,11 +155,12 @@ package body Link_Tests is
       Put_Line ("Test 4: Receive_Next returns High before Low");
       Send_Frame (Low, 50);
       Send_Frame (High, 50);
-      Wait_Ms (2);                --  both frames are on the far side by now
+      Wait_Ms (Class_Timeout_Ms (Low));   --  both frames have arrived by now
       Start := Now;
       loop
          Driver.Receive_Next (Frame, Result);
-         exit when Result /= Empty or else Elapsed_Ms (Start) >= 10;
+         exit when Result /= Empty
+           or else Elapsed_Ms (Start) >= Unsigned_64 (Class_Timeout_Ms (High));
       end loop;
       Check_Receive (High, Result, OK);
       if Result = OK then
@@ -177,7 +180,7 @@ package body Link_Tests is
    procedure Test_Back_Pressure is
       Before : constant Natural := Failures;
       First  : constant := 100;      --  pattern numbers for this test
-      Limit  : constant := 64;
+      Limit  : constant := 4 * 64;   --  well past TX (64) + RX (16) slots
       Count  : Natural := 0;
       Result : Send_Result := OK;
    begin
@@ -189,7 +192,8 @@ package body Link_Tests is
       end loop;
       Put_Value ("frames accepted before No_Room:", Unsigned_32 (Count));
       Check_Send ("filling Low", Result, No_Room);
-      Check ("fewer than one TX FIFO (16) accepted", Count >= 16);
+      Check ("fewer than a full Low TX FIFO accepted",
+             Count >= Send_Slots (Low));
 
       for K in 0 .. Count - 1 loop
          Expect_Frame (Low, First + K, Sequence_Number ((5 + K) mod 64));

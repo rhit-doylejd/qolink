@@ -83,6 +83,13 @@ package body Test_Console is
       Put_Dec (Unsigned_64 (Value));
    end Put_Dec;
 
+   procedure Put_Hex (Value : Unsigned_8) is
+      Hex : constant String := "0123456789ABCDEF";
+   begin
+      UART.Put (Hex (Hex'First + Natural (Value / 16)));
+      UART.Put (Hex (Hex'First + Natural (Value mod 16)));
+   end Put_Hex;
+
    procedure Put_Us (Ticks : Unsigned_64) is
       Per_Us   : constant := MTime.Ticks_Per_Microsecond;   --  100
       Hundreds : constant Unsigned_64 := (Ticks mod Per_Us) * 100 / Per_Us;
@@ -95,6 +102,11 @@ package body Test_Console is
       Put_Dec (Hundreds);
       UART.Put (" us");
    end Put_Us;
+
+   procedure Put_Link_Time (Link_Ticks : Unsigned_64) is
+   begin
+      Put_Us (Link_Ticks * Link_Tick_CPU_Ticks);
+   end Put_Link_Time;
 
    procedure Put_Value (What : String; Value : Unsigned_32) is
    begin
@@ -210,11 +222,12 @@ package body Test_Console is
          UART.Put_Line ("");
          if Stats.Received (C) > 0 then
             UART.Put ("    latency min ");
-            Put_Us (Unsigned_64 (Stats.Latency_Min (C)));
+            Put_Link_Time (Unsigned_64 (Stats.Latency_Min (C)));
             UART.Put (", avg ");
-            Put_Us (Stats.Latency_Sum (C) / Unsigned_64 (Stats.Received (C)));
+            Put_Link_Time
+              (Stats.Latency_Sum (C) / Unsigned_64 (Stats.Received (C)));
             UART.Put (", max ");
-            Put_Us (Unsigned_64 (Stats.Latency_Max (C)));
+            Put_Link_Time (Unsigned_64 (Stats.Latency_Max (C)));
             UART.Put_Line ("");
          end if;
       end loop;
@@ -227,8 +240,8 @@ package body Test_Console is
       UART.Put (", discarded ");
       Put_Dec (Stats.Discarded);
       UART.Put_Line ("");
-      UART.Put ("  D_wire ");
-      Put_Us (Unsigned_64 (Stats.D_Wire));
+      UART.Put ("  line delay ");
+      Put_Link_Time (Unsigned_64 (Stats.Line_Delay));
       UART.Put_Line ("");
    end Put_Stats;
 

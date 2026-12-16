@@ -155,4 +155,60 @@ package body NEORV32.UART0 is
       end loop;
    end Put_Hex;
 
+   ---------------------------------------------------------------------------
+   --  Receive
+   ---------------------------------------------------------------------------
+
+   --  Set after a CR, so the LF of a CR LF pair does not end a second line.
+   Last_Was_CR : Boolean := False;
+
+   function Char_Available return Boolean is (Regs.CTRL.RX_Not_Empty);
+
+   procedure Get (C : out Character) is
+   begin
+      while not Regs.CTRL.RX_Not_Empty loop
+         null;
+      end loop;
+      declare
+         D : constant Data_Register := Regs.DATA;   --  one read = one pop
+      begin
+         C := Character'Val (D.RTX);
+      end;
+   end Get;
+
+   procedure Get_Line (Item : out String; Last : out Natural) is
+      C : Character;
+   begin
+      Last := Item'First - 1;
+      loop
+         Get (C);
+         if C = ASCII.LF and then Last_Was_CR then
+            Last_Was_CR := False;            --  second half of CR LF
+         else
+            Last_Was_CR := C = ASCII.CR;
+            case C is
+               when ASCII.CR | ASCII.LF =>
+                  Put (ASCII.CR);
+                  Put (ASCII.LF);
+                  exit;
+               when ASCII.BS | ASCII.DEL =>
+                  if Last >= Item'First then
+                     Last := Last - 1;
+                     Put (ASCII.BS);
+                     Put (' ');
+                     Put (ASCII.BS);
+                  end if;
+               when ' ' .. '~' =>
+                  if Last < Item'Last then
+                     Last := Last + 1;
+                     Item (Last) := C;
+                     Put (C);
+                  end if;
+               when others =>
+                  null;
+            end case;
+         end if;
+      end loop;
+   end Get_Line;
+
 end NEORV32.UART0;

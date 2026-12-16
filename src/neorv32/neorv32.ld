@@ -7,7 +7,7 @@ MEMORY
   DMEM (rwx) : ORIGIN = 0x80000000, LENGTH = 8K
 }
 
-__stack_size = 2K;
+__stack_size = 4K;   /* message_demo needs ~2.6 KB: check with -cargs -fstack-usage */
 
 SECTIONS
 {

@@ -26,6 +26,7 @@ BIN       := build/$(APP).bin
 VHD       := build/neorv32_imem_image.vhd
 EXE       := $(if $(filter Windows_NT,$(OS)),.exe)
 IMAGE_GEN := $(NEORV32)/sw/image_gen/image_gen$(EXE)
+APP_STAMP := build/last_app
 
 .PHONY: hw sim clean prove FORCE
 .DEFAULT_GOAL := hw
@@ -42,8 +43,15 @@ $(BIN): $(ELF)
 	@mkdir -p build
 	riscv64-elf-objcopy -O binary $< $@
 
+# Holds the APP of the last image. Rewritten only when APP changes, so the
+# image is regenerated after switching apps even if the new app's .bin is
+# older than the image.
+$(APP_STAMP): FORCE
+	@mkdir -p build
+	@if [ "$$(cat $@ 2>/dev/null)" != "$(APP)" ]; then echo "$(APP)" > $@; fi
+
 # image_gen names the VHDL package after the output file name
-$(VHD): $(BIN) $(IMAGE_GEN)
+$(VHD): $(BIN) $(IMAGE_GEN) $(APP_STAMP)
 	$(IMAGE_GEN) -t vhd -i $< -o $@
 
 # NEORV32's own rule for its image generator
@@ -51,7 +59,7 @@ $(IMAGE_GEN): $(NEORV32)/sw/image_gen/image_gen.c
 	$(MAKE) -C $(NEORV32) -f sw/common/common.mk NEORV32_HOME=. sw/image_gen/image_gen$(EXE)
 
 clean:
-	rm -f $(BIN) $(VHD)
+	rm -f $(BIN) $(VHD) $(APP_STAMP)
 
 # -U: every unit, not just those the current APP uses (see qolink.gpr)
 prove:

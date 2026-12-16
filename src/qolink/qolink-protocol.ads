@@ -24,6 +24,12 @@ is
    type Data_Class is (Low, Medium, High);
    for Data_Class use (Low => 2#00#, Medium => 2#01#, High => 2#10#);
 
+   --  Buffer depths in frames (spec v1, "Arbitration Layer").
+   type Slot_Counts is array (Data_Class) of Positive;
+
+   Send_Slots    : constant Slot_Counts := [Low => 64, Medium => 16, High => 16];
+   Receive_Slots : constant Slot_Counts := [Low => 16, Medium => 16, High => 32];
+
    ---------------------------------------------------------------------------
    --  Link state machine (ADR-0007)
    ---------------------------------------------------------------------------
@@ -36,14 +42,14 @@ is
    type Link_Status is record
       Signal_Detected : Boolean;   --  valid Manchester signal on RX
       Partner_Seen    : Boolean;   --  first credit frame received
-      D_Wire_Valid    : Boolean;   --  round-trip echo measured
+      Line_Delay_Valid : Boolean;  --  line delay measured (spec v1)
       Credit_Timeout  : Boolean;   --  no credits for too long
       Error_Threshold : Boolean;   --  too many CRC errors / aborted frames
    end record;
 
    type Link_Event is
      (Signal_Detected,   --  signal present, partner not ready yet
-      Partner_Ready,     --  partner seen and D_wire measured
+      Partner_Ready,     --  partner seen and line delay measured
       Signal_Lost,
       Error_Threshold,
       Credit_Timeout,
@@ -59,7 +65,7 @@ is
          (if To_Event'Result = Partner_Ready
           then Status.Signal_Detected
                and Status.Partner_Seen
-               and Status.D_Wire_Valid
+               and Status.Line_Delay_Valid
                and not Status.Credit_Timeout
                and not Status.Error_Threshold);
 
@@ -118,10 +124,6 @@ is
 
    subtype Missed_Count is Natural range 0 .. Sequence_Number'Modulus - 1;
 
-   --  Frames in flight per class can never exceed the receive slots
-   --  (ADR-0006), so a gap this large cannot be explained by loss alone.
-   Credit_Window : constant := 16;
-
    --  Next sequence number expected for each class. Starts at 0 after reset,
    --  matching the framer (the framer's counters also reset on link reset).
    type Sequence_Tracker is array (Data_Class) of Sequence_Number;
@@ -130,9 +132,11 @@ is
 
    --  Record a received frame's sequence number. Missed is how many frames
    --  of that class were skipped since the last one (0 = none lost).
-   --  Sequence_Error is set when the gap is at least Credit_Window: more
-   --  frames than could ever be in flight, so the sequence itself is wrong
-   --  (ADR-0010). The frame is still accepted and the tracker resyncs.
+   --  Sequence_Error is set when the gap is at least the class's receive
+   --  slots: credits never allow more frames than that in flight, so the
+   --  sequence itself is wrong (ADR-0010). Receive_Slots stays below the
+   --  64-value sequence space. The frame is accepted and the tracker
+   --  resyncs.
    procedure Check_Sequence
      (Tracker        : in out Sequence_Tracker;
       Class          : Data_Class;
@@ -142,7 +146,7 @@ is
    with
      Post =>
        Missed = Natural (Received - Tracker'Old (Class))
-       and then Sequence_Error = (Missed >= Credit_Window)
+       and then Sequence_Error = (Missed >= Receive_Slots (Class))
        and then Tracker (Class) = Received + 1
        and then
          (for all C in Data_Class =>

@@ -3,6 +3,7 @@ with QOLink.Driver;
 with QOLink.Protocol;   use QOLink.Protocol;
 with QOLink.Types;      use QOLink.Types;
 with Round_Trip_Format; use Round_Trip_Format;
+with Link_Session;      use Link_Session;
 with Test_Console;      use Test_Console;
 
 package body Round_Trip is
@@ -11,7 +12,6 @@ package body Round_Trip is
 
    Echoes_Sent    : Unsigned_32 := 0;
    Echoes_Failed  : Unsigned_32 := 0;
-   Faults_Handled : Unsigned_32 := 0;
 
    ---------------------------------------------------------------------------
    --  Min / average / max of a series of tick values
@@ -59,57 +59,6 @@ package body Round_Trip is
       B_To_A        : Figures;
    end record;
 
-   ---------------------------------------------------------------------------
-   --  Link handling
-   ---------------------------------------------------------------------------
-
-   --  Wait, for as long as it takes, until the link is Up. Resets a faulted
-   --  link. Prints the state once a second so the operator can see that
-   --  the board is waiting for its partner.
-   procedure Bring_Up is
-      Link_Up : Boolean;
-   begin
-      loop
-         Driver.Wait_Until_Up (Timeout_Ms => 1_000, Link_Up => Link_Up);
-         exit when Link_Up;
-         Put ("  waiting for partner, state ");
-         Put (Driver.State);
-         Put_Line ("");
-         if Driver.State = Fault then
-            Driver.Reset_Link;
-         end if;
-      end loop;
-      Put_Line ("  link Up");
-   end Bring_Up;
-
-   --  Re-establish the link if it went down; True if it had to.
-   procedure Recover_If_Needed (Recovered : out Boolean) is
-   begin
-      Recovered := Driver.State /= Up;
-      if Recovered then
-         Put ("  link lost (state ");
-         Put (Driver.State);
-         Put_Line ("), resetting");
-         Faults_Handled := Faults_Handled + 1;
-         Driver.Reset_Link;
-         Bring_Up;
-      end if;
-   end Recover_If_Needed;
-
-   --  Send, retrying while the TX FIFO is full, for up to Send_Timeout_Ms.
-   procedure Send_Retry
-     (Class : Data_Class; Data : Payload; Result : out Send_Result)
-   is
-      Start : constant Unsigned_64 := Now;
-   begin
-      loop
-         Driver.Send (Class, Data, Result);
-         exit when Result /= No_Room
-           or else Elapsed_Ms (Start) >= Send_Timeout_Ms;
-         Driver.Poll;
-      end loop;
-   end Send_Retry;
-
    --  Echo a ping back on its own class.
    procedure Answer (Ping : RX_Frame) is
       Result : Send_Result;
@@ -153,8 +102,11 @@ package body Round_Trip is
                Answer (Frame);                 --  loopback, or a pinging partner
             elsif Is_Echo_Of (Frame.Data, Class, Round) then
                Add (R.Round_Trip, Now - Sent_At);
-               Add (R.A_To_B, Unsigned_64 (Latency_In_Of (Frame.Data)));
-               Add (R.B_To_A, Unsigned_64 (Frame.Latency));
+               --  Figures hold CPU ticks; link latencies are 80 ns ticks.
+               Add (R.A_To_B, Unsigned_64 (Latency_In_Of (Frame.Data))
+                                * Link_Tick_CPU_Ticks);
+               Add (R.B_To_A, Unsigned_64 (Frame.Latency)
+                                * Link_Tick_CPU_Ticks);
                R.OK := R.OK + 1;
                return;
             elsif Is_Echo (Frame.Data)
@@ -166,7 +118,7 @@ package body Round_Trip is
                R.Bad := R.Bad + 1;
             end if;
          end if;
-         exit when Elapsed_Ms (Sent_At) >= Reply_Timeout_Ms;
+         exit when Elapsed_Ms (Sent_At) >= Unsigned_64 (Class_Timeout_Ms (Class));
       end loop;
       R.Timeouts := R.Timeouts + 1;
    end Ping_Once;
@@ -222,7 +174,7 @@ package body Round_Trip is
          Check ("corrupted frames on", C, Results (C).Bad = 0);
       end loop;
       Put_Value ("echoes sent by this board:", Echoes_Sent);
-      Put_Value ("link resets:", Faults_Handled);
+      Put_Value ("link resets:", Resets);
       Check ("echo send failures", Echoes_Failed = 0);
       Put_Stats;
       Verdict;
@@ -282,7 +234,7 @@ package body Round_Trip is
             Put (", CRC errors ");
             Put_Dec (Unsigned_32 (Stats.CRC_Errors));
             Put (", resets ");
-            Put_Dec (Faults_Handled);
+            Put_Dec (Resets);
             Put_Line ("");
          end if;
       end loop;
