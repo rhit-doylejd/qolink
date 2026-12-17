@@ -2216,7 +2216,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "jlc:TS3L110PWR"
+		(symbol "jlc:TS3L110DGVR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2232,7 +2232,7 @@
 					)
 				)
 			)
-			(property "Value" "TS3L110PWR"
+			(property "Value" "TS3L110DGVR"
 				(at 0 -13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2242,7 +2242,7 @@
 					)
 				)
 			)
-			(property "Footprint" "jlc:TSSOP-16_L5.0-W4.4-P0.65-LS6.4-BL"
+			(property "Footprint" "jlc:TVSOP-16_L3.6-W4.4-P0.40-LS6.6-BL"
 				(at 0 -16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2253,7 +2253,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C2652440.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C2150842.pdf"
 				(at 0 -19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2286,7 +2286,7 @@
 					)
 				)
 			)
-			(property "MPN" "TS3L110PWR"
+			(property "MPN" "TS3L110DGVR"
 				(at 0 -24.13 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2297,7 +2297,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2652440"
+			(property "LCSC Part" "C2150842"
 				(at 0 -26.67 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2319,7 +2319,7 @@
 					)
 				)
 			)
-			(symbol "TS3L110PWR_0_1"
+			(symbol "TS3L110DGVR_0_1"
 				(rectangle
 					(start -6.35 11.43)
 					(end 6.35 -11.43)
@@ -7585,7 +7585,7 @@
 		)
 	)
 	(symbol
-		(lib_id "jlc:TS3L110PWR")
+		(lib_id "jlc:TS3L110DGVR")
 		(at 149.86 93.98 0)
 		(unit 1)
 		(body_style 1)
@@ -7597,7 +7597,7 @@
 		(fields_autoplaced yes)
 		(uuid "7a5407d3-1759-41df-9788-9aead3d7bc7b")
 		(property "Reference" "U4"
-			(at 149.86 78.0359 0)
+			(at 149.86 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7606,8 +7606,8 @@
 				)
 			)
 		)
-		(property "Value" "TS3L110PWR"
-			(at 149.86 80.5759 0)
+		(property "Value" "TS3L110DGVR"
+			(at 149.86 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7616,7 +7616,7 @@
 				)
 			)
 		)
-		(property "Footprint" "jlc:TSSOP-16_L5.0-W4.4-P0.65-LS6.4-BL"
+		(property "Footprint" "jlc:TVSOP-16_L3.6-W4.4-P0.40-LS6.6-BL"
 			(at 149.86 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -7627,7 +7627,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2652440.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2150842.pdf"
 			(at 149.86 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -7660,7 +7660,7 @@
 				)
 			)
 		)
-		(property "MPN" "TS3L110PWR"
+		(property "MPN" "TS3L110DGVR"
 			(at 149.86 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7671,7 +7671,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2652440"
+		(property "LCSC Part" "C2150842"
 			(at 149.86 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -7897,7 +7897,7 @@
 		)
 	)
 	(symbol
-		(lib_id "jlc:TS3L110PWR")
+		(lib_id "jlc:TS3L110DGVR")
 		(at 106.68 93.98 0)
 		(unit 1)
 		(body_style 1)
@@ -7918,7 +7918,7 @@
 				)
 			)
 		)
-		(property "Value" "TS3L110PWR"
+		(property "Value" "TS3L110DGVR"
 			(at 106.68 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7928,7 +7928,7 @@
 				)
 			)
 		)
-		(property "Footprint" "jlc:TSSOP-16_L5.0-W4.4-P0.65-LS6.4-BL"
+		(property "Footprint" "jlc:TVSOP-16_L3.6-W4.4-P0.40-LS6.6-BL"
 			(at 106.68 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -7939,7 +7939,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2652440.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2150842.pdf"
 			(at 106.68 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -7972,7 +7972,7 @@
 				)
 			)
 		)
-		(property "MPN" "TS3L110PWR"
+		(property "MPN" "TS3L110DGVR"
 			(at 106.68 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7983,7 +7983,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2652440"
+		(property "LCSC Part" "C2150842"
 			(at 106.68 120.65 0)
 			(hide yes)
 			(show_name no)
