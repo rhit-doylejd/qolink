@@ -4290,12 +4290,12 @@
 		(uuid "232d4e3d-e4da-485a-8a12-3e79f87d4a4d")
 	)
 	(label "clk-"
-		(at 88.9 46.99 0)
+		(at 76.2 46.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "266471f9-40d6-473e-936b-fa1485bc3886")
 	)
@@ -4770,12 +4770,12 @@
 		(uuid "afbf9171-69bf-4682-9859-aa3277bc8802")
 	)
 	(label "dat-"
-		(at 76.2 46.99 180)
+		(at 88.9 46.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b68c6db6-bf9e-473d-889f-57853bad7f39")
 	)
@@ -4840,12 +4840,12 @@
 		(uuid "c9e34708-8c93-44ec-a09c-a3018309b2bb")
 	)
 	(label "dat+"
-		(at 76.2 44.45 180)
+		(at 88.9 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "ce76fbe7-3fa2-459c-bec0-f9ac944733f1")
 	)
@@ -4880,12 +4880,12 @@
 		(uuid "d0122d28-522e-45dc-9ca6-1e427afa8943")
 	)
 	(label "clk+"
-		(at 88.9 44.45 0)
+		(at 76.2 44.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "d43e0968-358e-4749-884d-290bf718ee6c")
 	)
