@@ -4320,7 +4320,7 @@
 		(uuid "2c1e77fd-a8a8-4113-93d3-e4e7e589c377")
 	)
 	(label "dat_in"
-		(at 130.81 140.97 180)
+		(at 130.81 143.51 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4380,7 +4380,7 @@
 		(uuid "47501c57-e4c7-4e2f-a221-5fe625ac5c90")
 	)
 	(label "clk_in"
-		(at 130.81 143.51 180)
+		(at 130.81 140.97 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4409,7 +4409,7 @@
 		)
 		(uuid "504c4fa4-2cdd-4766-829b-836405041990")
 	)
-	(label "RXB+"
+	(label "RXA+"
 		(at 193.04 147.32 0)
 		(effects
 			(font
@@ -4449,7 +4449,7 @@
 		)
 		(uuid "5783ea16-4b29-4342-b4e9-5799fd6ba9d0")
 	)
-	(label "RXA-"
+	(label "RXB-"
 		(at 193.04 142.24 0)
 		(effects
 			(font
@@ -4919,7 +4919,7 @@
 		)
 		(uuid "d6b5146e-bd7f-407a-a06f-20770b0a4677")
 	)
-	(label "RXA+"
+	(label "RXB+"
 		(at 193.04 132.08 0)
 		(effects
 			(font
@@ -4929,7 +4929,7 @@
 		)
 		(uuid "d87e57e6-b573-4a22-acc1-c8462bc46365")
 	)
-	(label "RXB-"
+	(label "RXA-"
 		(at 193.04 157.48 0)
 		(effects
 			(font
