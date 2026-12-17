@@ -4310,12 +4310,12 @@
 		(uuid "2b169d5f-58af-4a7c-a5f1-5d08e73862ff")
 	)
 	(label "T2-"
-		(at 158.75 97.79 0)
+		(at 140.97 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "2c1e77fd-a8a8-4113-93d3-e4e7e589c377")
 	)
@@ -4360,12 +4360,12 @@
 		(uuid "3703b216-c6d0-4105-8e0f-13b97d341a39")
 	)
 	(label "T2+"
-		(at 158.75 90.17 0)
+		(at 140.97 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "4436ec24-f97c-4d27-90ee-a4a5eff3c93f")
 	)
@@ -4390,12 +4390,12 @@
 		(uuid "48730b03-f9dd-48e2-8014-702b90ad16f4")
 	)
 	(label "T1+"
-		(at 158.75 92.71 0)
+		(at 140.97 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "4ed70e29-faf8-4fa7-8436-b773a34f2d22")
 	)
@@ -4420,12 +4420,12 @@
 		(uuid "50b2bfa6-af92-47d4-817c-f2814302d8df")
 	)
 	(label "T1-"
-		(at 158.75 100.33 0)
+		(at 140.97 97.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "55e209b0-9063-42b2-80f0-5cb32b4c2c80")
 	)
@@ -4480,12 +4480,12 @@
 		(uuid "5c5e5ee5-284e-4880-b7d5-381e84994007")
 	)
 	(label "T3-"
-		(at 140.97 97.79 180)
+		(at 158.75 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "62ac9d75-de48-4850-b376-4c1850f245ad")
 	)
@@ -4580,12 +4580,12 @@
 		(uuid "82ab70e3-b70e-4eb2-92de-bff1ad8d87ac")
 	)
 	(label "RXA+"
-		(at 158.75 95.25 0)
+		(at 140.97 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "872244bd-0614-4a32-98b7-3678ff6a5d3f")
 	)
@@ -4610,12 +4610,12 @@
 		(uuid "8c1bb18b-6cae-45ac-a1ae-00b98bcfe875")
 	)
 	(label "T3+"
-		(at 140.97 90.17 180)
+		(at 158.75 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "8cf556d4-8904-4166-bc8d-fc982be48407")
 	)
@@ -4630,12 +4630,12 @@
 		(uuid "8f2f80a2-032a-42d6-84cb-7933077a48a6")
 	)
 	(label "RXB+"
-		(at 140.97 92.71 180)
+		(at 158.75 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "976c5cfc-ff78-4e6d-b3f4-2273f5451de0")
 	)
@@ -4690,12 +4690,12 @@
 		(uuid "a56f69f6-35d5-48af-9877-8bf889dda991")
 	)
 	(label "T4+"
-		(at 140.97 87.63 180)
+		(at 158.75 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "a8a25a8a-883b-4d0c-92fb-40464a38869d")
 	)
@@ -4710,12 +4710,12 @@
 		(uuid "aa6f9550-b333-427b-9bbd-dfdeea97fcc8")
 	)
 	(label "T4-"
-		(at 140.97 95.25 180)
+		(at 158.75 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "abc4b3b1-3a1a-4e9a-b84f-7c56d3d4d15e")
 	)
@@ -4850,12 +4850,12 @@
 		(uuid "ce76fbe7-3fa2-459c-bec0-f9ac944733f1")
 	)
 	(label "RXB-"
-		(at 140.97 100.33 180)
+		(at 158.75 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "cec4f767-055c-4532-8975-2d4b48672661")
 	)
@@ -4910,12 +4910,12 @@
 		(uuid "d62022bd-7c4d-4359-95fe-c451455d7b9e")
 	)
 	(label "RXA-"
-		(at 158.75 102.87 0)
+		(at 140.97 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "d6b5146e-bd7f-407a-a06f-20770b0a4677")
 	)
