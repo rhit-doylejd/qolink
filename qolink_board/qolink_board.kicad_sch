@@ -5970,8 +5970,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 208.28 144.78 90)
-		(mirror x)
+		(at 208.28 157.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5981,7 +5980,7 @@
 		(dnp no)
 		(uuid "3485a2b3-2890-489f-88b5-d256c6afe1a2")
 		(property "Reference" "R15"
-			(at 208.28 148.336 90)
+			(at 208.28 153.924 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5991,7 +5990,7 @@
 			)
 		)
 		(property "Value" "51"
-			(at 208.28 146.812 90)
+			(at 208.28 155.448 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6001,7 +6000,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 208.28 144.78 0)
+			(at 208.28 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6012,7 +6011,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 144.78 0)
+			(at 208.28 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6023,7 +6022,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 208.28 144.78 0)
+			(at 208.28 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6127,8 +6126,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 208.28 157.48 90)
-		(mirror x)
+		(at 208.28 144.78 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6138,7 +6136,7 @@
 		(dnp no)
 		(uuid "3aed04d4-6078-4c5a-948b-8b30eea5b4d5")
 		(property "Reference" "R14"
-			(at 208.28 155.702 90)
+			(at 208.28 146.812 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6148,7 +6146,7 @@
 			)
 		)
 		(property "Value" "51"
-			(at 208.28 154.178 90)
+			(at 208.28 148.336 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6158,7 +6156,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 208.28 157.48 0)
+			(at 208.28 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6169,7 +6167,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 157.48 0)
+			(at 208.28 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6180,7 +6178,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 208.28 157.48 0)
+			(at 208.28 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
