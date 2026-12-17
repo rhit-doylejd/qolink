@@ -7,7 +7,7 @@
 	(title_block
 		(title "Pmod to differential signal over RJ45")
 		(date "2026-12-12")
-		(rev "${REV}")
+		(rev "0.4.0")
 		(company "AdaCore: QOLink by Rose-Hulman")
 		(comment 1 "Clock goes over the pairs as used in 1Gbps, also swaped when X-over is high.")
 		(comment 2 "Potentialy data at 100Mbps TX and RX, when X-over is high,becomes RX and TXswaped.")
@@ -5222,7 +5222,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 91.44 129.5399 0)
+			(at 94.742 129.286 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 3.2,
-          "height": 3.2,
-          "width": 3.2
+          "drill": 0.0,
+          "height": 0.4,
+          "width": 0.46
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -258,7 +258,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "${REV}"
+      "sch_revision": "0.4.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -532,9 +532,11 @@
         "wire_width": 6
       },
       {
+        "bus_width": 12,
         "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.2,
+        "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "IO",
@@ -544,7 +546,8 @@
         "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.6,
-        "via_drill": 0.3
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -554,12 +557,8 @@
     "netclass_assignments": {},
     "netclass_patterns": [
       {
-        "netclass": "Default",
-        "pattern": ""
-      },
-      {
         "netclass": "IO",
-        "pattern": "/clk_in"
+        "pattern": ""
       },
       {
         "netclass": "IO",
@@ -568,10 +567,6 @@
       {
         "netclass": "IO",
         "pattern": "/dat."
-      },
-      {
-        "netclass": "IO",
-        "pattern": "/dat_in"
       }
     ]
   },
@@ -592,7 +587,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "Order Files ${REV}/${PROJECTNAME}.csv",
+    "bom_export_filename": "Order Files ${REVISION}/${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -857,9 +852,7 @@
       "qolink_board"
     ]
   ],
-  "text_variables": {
-    "REV": "0.4.0"
-  },
+  "text_variables": {},
   "tuning_profiles": {
     "meta": {
       "version": 0
