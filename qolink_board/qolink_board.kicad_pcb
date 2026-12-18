@@ -5365,7 +5365,7 @@
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
-			(at -1.27 0 0)
+			(at -1.37 0 0)
 			(layer "B.SilkS")
 			(uuid "8ba06766-6968-4dde-b905-838205b9ed43")
 			(effects
@@ -7215,7 +7215,7 @@
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C3"
-			(at 0.345 -0.97 180)
+			(at 0.98 -0.97 180)
 			(layer "B.SilkS")
 			(uuid "bf7565ff-d112-4b13-89e4-57b980c33694")
 			(effects
@@ -10299,7 +10299,7 @@
 		(uuid "5172c3fd-d044-4e34-b290-1326f07f5294")
 	)
 	(via
-		(at 149.225 93.345)
+		(at 149.025 94.915)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
