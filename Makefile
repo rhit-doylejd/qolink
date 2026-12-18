@@ -1,0 +1,52 @@
+# ============================================================================
+# QOLink firmware -> NEORV32 IMEM image (build/neorv32_imem_image.vhd)
+#
+#   make, make hw   hardware image   (Simulation_Build = False)
+#   make sim        simulation image (Simulation_Build = True)
+#   make clean
+#
+# Run through Alire so the RISC-V tools (and, on Windows, Alire's MSYS2 make,
+# sed, grep, gcc) are on PATH:   alr exec -- make
+# hw/boards/nexys_a7_100t/build.tcl and hw/sim/run_system_sim.tcl do this.
+#
+# alr build runs every time; gprbuild knows the Ada dependencies and leaves
+# the ELF untouched when nothing changed, so objcopy and image_gen only run
+# when the program really changed. Switching between make hw and make sim
+# changes the -gnateDTARGET switch, so gprbuild recompiles the program.
+# ============================================================================
+
+NEORV32   := hw/third_party/neorv32
+MAIN      := $(shell sed -n 's/.*for Main use ("\([^"]*\)\.adb").*/\1/p' qolink.gpr)
+ELF       := bin/$(MAIN)
+BIN       := build/$(MAIN).bin
+VHD       := build/neorv32_imem_image.vhd
+EXE       := $(if $(filter Windows_NT,$(OS)),.exe)
+IMAGE_GEN := $(NEORV32)/sw/image_gen/image_gen$(EXE)
+
+.PHONY: hw sim clean FORCE
+.DEFAULT_GOAL := hw
+
+# The target name is passed to Ada as TARGET (qolink.gpr, default hw)
+hw:  TARGET := hw
+sim: TARGET := sim
+hw sim: $(VHD)
+
+$(ELF): FORCE
+	alr -n build -- -XQOLINK_TARGET=$(TARGET)
+
+$(BIN): $(ELF)
+	@mkdir -p build
+	riscv64-elf-objcopy -O binary $< $@
+
+# image_gen names the VHDL package after the output file name
+$(VHD): $(BIN) $(IMAGE_GEN)
+	$(IMAGE_GEN) -t vhd -i $< -o $@
+
+# NEORV32's own rule for its image generator
+$(IMAGE_GEN): $(NEORV32)/sw/image_gen/image_gen.c
+	$(MAKE) -C $(NEORV32) -f sw/common/common.mk NEORV32_HOME=. sw/image_gen/image_gen$(EXE)
+
+clean:
+	rm -f $(BIN) $(VHD)
+
+FORCE:
