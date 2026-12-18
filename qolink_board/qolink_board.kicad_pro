@@ -232,8 +232,8 @@
           "corner_style": 1,
           "max_amplitude": 1.0,
           "min_amplitude": 0.1,
-          "single_sided": false,
-          "spacing": 0.2
+          "single_sided": true,
+          "spacing": 0.3
         },
         "single_track_defaults": {
           "corner_radius_percentage": 80,
@@ -542,13 +542,28 @@
         "microvia_drill": 0.1,
         "name": "IO",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.1,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "skew",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -568,6 +583,10 @@
       {
         "netclass": "IO",
         "pattern": "/dat."
+      },
+      {
+        "netclass": "skew",
+        "pattern": "/T[1-4][+,-]"
       }
     ]
   },
