@@ -23,6 +23,9 @@ On JLCPCB Order form:
 
 ## Design though proces
 
+## Differential and "high speed" signals resource
+[](https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/High-Speed%20PCB%20Design%20Guide.pdf)
+
 ### Data rate attenuation
 ~Min data rate: 10Mbaud -> 4Mbaud  
 Cuts voltage in half at DC (-6.9dB), -3dB poinit at minimum data rate, higher datarates attenuate signals more at higher data rates. Capacitors changed from 15 to 40pF, -3dB point calculations  
