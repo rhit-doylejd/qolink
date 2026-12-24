@@ -599,6 +599,10 @@
       {
         "netclass": "RJ pairs",
         "pattern": "/T[1-4][+,-]"
+      },
+      {
+        "netclass": "RJ pairs",
+        "pattern": "/[T,R]X[A,B][+,-]"
       }
     ]
   },
@@ -875,7 +879,7 @@
         "uuid": "3a92b0d0-1dd6-4546-9435-f44988d57a00"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-19,C1-14,D1-2,J1,JP1-2,Q1-2,R1-26,RJ1,U1-8",
+    "used_designators": "#FLG1-2,#PWR1-25,C1-16,D1-2,J1,JP1-2,Q1-2,R1-26,RJ1,U1-8",
     "variants": []
   },
   "sheets": [
