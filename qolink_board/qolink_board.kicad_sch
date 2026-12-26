@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Pmod to differential signal over RJ45")
-		(date "2026-12-12")
-		(rev "0.4.0")
+		(date "2026-12-26")
+		(rev "0.5.0")
 		(company "AdaCore: QOLink by Rose-Hulman")
 		(comment 1 "Clock goes over the pairs as used in 1Gbps, also swaped when X-over is high.")
 		(comment 2 "Potentialy data at 100Mbps TX and RX, when X-over is high,becomes RX and TXswaped.")
@@ -5409,7 +5409,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C76991"
+		(property "LCSC Part" "C66938"
 			(at 92.71 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -6344,7 +6344,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C76991"
+		(property "LCSC Part" "C66938"
 			(at 125.73 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -6593,6 +6593,17 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
+			(at 119.38 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C102686"
 			(at 119.38 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7416,7 +7427,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C76991"
+		(property "LCSC Part" "C66938"
 			(at 213.36 151.13 90)
 			(hide yes)
 			(show_name no)
@@ -7678,7 +7689,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C76991"
+		(property "LCSC Part" "C66938"
 			(at 92.71 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7959,7 +7970,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b5a52c9-9f19-4d02-9fc8-3cca90f52cc5")
@@ -8385,7 +8396,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C76991"
+		(property "LCSC Part" "C66938"
 			(at 201.93 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -9789,7 +9800,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C76991"
+		(property "LCSC Part" "C66938"
 			(at 172.72 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9823,7 +9834,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "c542e99c-d78a-4b32-8960-da793ea0e4b4")
 		(property "Reference" "RJ1"
@@ -10279,7 +10290,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C76991"
+		(property "LCSC Part" "C66938"
 			(at 161.29 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -10587,7 +10598,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C76991"
+		(property "LCSC Part" "C66938"
 			(at 124.46 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10912,7 +10923,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C76991"
+		(property "LCSC Part" "C66938"
 			(at 213.36 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -11587,34 +11598,34 @@
 			)
 		)
 		(pin "3"
-			(uuid "482ceb9d-0ad8-4887-a1f7-62c6436dfdd2")
+			(uuid "482ceb9d-0ad8-4887-a1f7-62c6436dfdd3")
 		)
 		(pin "2"
-			(uuid "d00e55d5-416a-4e93-ba64-540e5282ce9f")
+			(uuid "d00e55d5-416a-4e93-ba64-540e5282cea0")
 		)
 		(pin "6"
-			(uuid "d030de9b-89eb-4e8c-b344-9e5f8528ae57")
+			(uuid "d030de9b-89eb-4e8c-b344-9e5f8528ae58")
 		)
 		(pin "1"
-			(uuid "eb9d83b8-4829-46ae-b22e-701936be1699")
+			(uuid "eb9d83b8-4829-46ae-b22e-701936be169a")
 		)
 		(pin "4"
-			(uuid "a3acfb6f-0bc0-4765-9266-d110405ddbf1")
+			(uuid "a3acfb6f-0bc0-4765-9266-d110405ddbf2")
 		)
 		(pin "5"
-			(uuid "0090c281-b49c-4078-aa0d-e44801ad06dd")
+			(uuid "0090c281-b49c-4078-aa0d-e44801ad06de")
 		)
 		(pin "8"
-			(uuid "8d02bd59-2dac-475a-a7b7-9229c97caf88")
+			(uuid "8d02bd59-2dac-475a-a7b7-9229c97caf89")
 		)
 		(pin "7"
-			(uuid "ba449487-3baf-4090-b0bf-72ab55af4552")
+			(uuid "ba449487-3baf-4090-b0bf-72ab55af4553")
 		)
 		(pin "10"
-			(uuid "0777a264-6e22-481c-97d6-d6f98935926d")
+			(uuid "0777a264-6e22-481c-97d6-d6f98935926e")
 		)
 		(pin "9"
-			(uuid "42ac2d4f-f59e-4f7c-9e02-9cef098e8124")
+			(uuid "42ac2d4f-f59e-4f7c-9e02-9cef098e8125")
 		)
 		(instances
 			(project "qolink_board"
@@ -11767,7 +11778,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C76991"
+		(property "LCSC Part" "C66938"
 			(at 237.49 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -11892,34 +11903,34 @@
 			)
 		)
 		(pin "3"
-			(uuid "8be2933c-380e-4bd9-81c0-bc334d8304b8")
+			(uuid "8be2933c-380e-4bd9-81c0-bc334d8304b9")
 		)
 		(pin "4"
-			(uuid "013ec814-54e3-4d00-a208-cb9daeb5c5bc")
+			(uuid "013ec814-54e3-4d00-a208-cb9daeb5c5bd")
 		)
 		(pin "5"
-			(uuid "4fd15297-e190-4fc5-9eee-ec9bca3761ad")
+			(uuid "4fd15297-e190-4fc5-9eee-ec9bca3761ae")
 		)
 		(pin "6"
-			(uuid "da5944f6-97bf-4a4a-95cd-089839060305")
+			(uuid "da5944f6-97bf-4a4a-95cd-089839060306")
 		)
 		(pin "7"
-			(uuid "f7326625-5efb-419c-a197-5b3184202022")
+			(uuid "f7326625-5efb-419c-a197-5b3184202023")
 		)
 		(pin "8"
-			(uuid "f4cefbb7-5d7b-4f13-9a17-4876cc0f0e27")
+			(uuid "f4cefbb7-5d7b-4f13-9a17-4876cc0f0e28")
 		)
 		(pin "9"
-			(uuid "94ee8b5e-61d2-4141-bb23-8e5c375412b0")
+			(uuid "94ee8b5e-61d2-4141-bb23-8e5c375412b1")
 		)
 		(pin "10"
-			(uuid "5af59892-6101-4569-a287-df5e7bfb45f3")
+			(uuid "5af59892-6101-4569-a287-df5e7bfb45f4")
 		)
 		(pin "1"
-			(uuid "77298fd1-c895-4e9c-9ad0-cd90814bc93b")
+			(uuid "77298fd1-c895-4e9c-9ad0-cd90814bc93c")
 		)
 		(pin "2"
-			(uuid "8a00fff7-1478-4bdf-8fdd-923a206801f0")
+			(uuid "8a00fff7-1478-4bdf-8fdd-923a206801f1")
 		)
 		(instances
 			(project "qolink_board"
