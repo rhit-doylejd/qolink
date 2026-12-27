@@ -10,7 +10,7 @@
 	(title_block
 		(title "P-MOD differential RJ45 I/O")
 		(date "2026-12-25")
-		(rev "0.5.0")
+		(rev "0.5.1")
 		(comment 1 "Traces are length balanced by signal, bent pins from pmod eliminated with pin choices")
 		(comment 2 "Nexys pmod signal traces not taken into account")
 	)
@@ -4453,6 +4453,18 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "646bfcef-4ea8-444e-9ff2-3279894f7971")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/6b5a52c9-9f19-4d02-9fc8-3cca90f52cc5")
 		(sheetname "/")
@@ -7279,7 +7291,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_bom)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.167621 -0.38)
